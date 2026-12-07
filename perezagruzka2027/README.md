@@ -18,7 +18,8 @@ window.PEREZAGRUZKA_PAYMENTS = {
   revizia: "https://…",  // выдача бесплатного PDF
   planer:  "https://…",  // Продамус, 499 ₽
   finance: "https://…",  // Продамус, 490 ₽
-  arka:    "https://…"   // Продамус, 590 ₽
+  arka:    "https://…",  // Продамус, 590 ₽
+  bundle:  "https://…"   // Продамус, комплект из 3 планеров, 990 ₽
 };
 ```
 
