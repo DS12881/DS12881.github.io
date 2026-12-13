@@ -135,3 +135,6 @@ h1{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:38px;li
   .footer__grid{grid-template-columns:repeat(3,1fr)}
   .section__title{font-size:34px}
 }
+
+/* Ссылка на бесплатный квиз */
+.hero__quiz{margin:16px 0 0;font-size:14px;color:var(--muted)}
