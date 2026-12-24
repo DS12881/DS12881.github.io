@@ -1,5 +1,5 @@
 /* English Polo service worker — полный офлайн-кэш */
-const VERSION = 'english-polo-v4';
+const VERSION = 'english-polo-v5';
 const ASSETS = [
   './', './index.html', './manifest.json', './style.css', './app.js', './curriculum.json',
   './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'
