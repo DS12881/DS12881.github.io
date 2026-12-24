@@ -1,0 +1,3571 @@
+{
+ "version": 1,
+ "tracks": [
+  {
+   "id": "survival",
+   "title": "База и выживание",
+   "emoji": "🛟",
+   "desc": "Еда, магазины, транспорт, жильё, врач, деньги и связь"
+  },
+  {
+   "id": "waterpolo",
+   "title": "Водное поло и команда",
+   "emoji": "🤽",
+   "desc": "Вратарь (шапочка №1): команды с бровки, штанги, сейвы, первый пас, разговор с тренером, интервью"
+  },
+  {
+   "id": "peers",
+   "title": "Сверстники и общение",
+   "emoji": "🤝",
+   "desc": "Раздевалка, знакомство, переписка, сленг, small talk"
+  }
+ ],
+ "months": [
+  {
+   "month": 1,
+   "level": "A0",
+   "title_ru": "Первые слова и базовый барьер",
+   "goal_ru": "Освоить самые первые базовые слова и формулы вежливости в быту, на тренировке и при встрече со сверстниками.",
+   "weeks": "1–4"
+  },
+  {
+   "month": 2,
+   "level": "A1",
+   "title_ru": "Простые фразы и базовые позиции",
+   "goal_ru": "Научиться выражать простые потребности, понимать основные роли в водном поло и коротко отвечать напарникам.",
+   "weeks": "5–8"
+  },
+  {
+   "month": 3,
+   "level": "A1",
+   "title_ru": "Бытовая ориентировка и игровая терминология",
+   "goal_ru": "Ориентироваться в городе, магазине и аптеке, освоить ключевую терминологию игровых ситуаций и общаться в раздевалке.",
+   "weeks": "9–12"
+  },
+  {
+   "month": 4,
+   "level": "A2",
+   "title_ru": "Вопросы, самочувствие и тактические установки",
+   "goal_ru": "Уверенно задавать вопросы, объяснять характер боли или травмы и понимать тактические указания тренера.",
+   "weeks": "13–16"
+  },
+  {
+   "month": 5,
+   "level": "A2",
+   "title_ru": "Разговор с тренером и командное взаимодействие",
+   "goal_ru": "Свободно обсуждать игровые моменты, решать бытовые задачи без помощи и активно поддерживать дружеский диалог.",
+   "weeks": "17–20"
+  },
+  {
+   "month": 6,
+   "level": "B1",
+   "title_ru": "Интервью с клубом и беглый сленг",
+   "goal_ru": "Подготовиться к просмотру и интервью в американском/европейском клубе, свободно выражать мнение и шутить со сверстниками.",
+   "weeks": "21–24"
+  }
+ ],
+ "cards": [
+  {
+   "id": "m1-survival-01",
+   "month": 1,
+   "track": "survival",
+   "topic_ru": "Приветствие",
+   "en": "Hello",
+   "ru": "Здравствуйте / Привет",
+   "phon": "хэ-ЛОУ",
+   "ex_en": "Hello, my friend!",
+   "ex_ru": "Привет, мой друг!",
+   "tip_ru": "Универсальное приветствие в любой ситуации."
+  },
+  {
+   "id": "m1-survival-02",
+   "month": 1,
+   "track": "survival",
+   "topic_ru": "Вежливость",
+   "en": "Please",
+   "ru": "Пожалуйста",
+   "phon": "ПЛИЗ",
+   "ex_en": "Water, please.",
+   "ex_ru": "Воду, пожалуйста.",
+   "tip_ru": "Добавляй в конце любой просьбы."
+  },
+  {
+   "id": "m1-survival-03",
+   "month": 1,
+   "track": "survival",
+   "topic_ru": "Благодарность",
+   "en": "Thank you",
+   "ru": "Спасибо",
+   "phon": "СЭНК ю",
+   "ex_en": "Thank you very much.",
+   "ex_ru": "Большое спасибо.",
+   "tip_ru": "Звук 'th' произносится с кончиком языка между зубами."
+  },
+  {
+   "id": "m1-survival-04",
+   "month": 1,
+   "track": "survival",
+   "topic_ru": "Еда и напитки",
+   "en": "Water",
+   "ru": "Вода",
+   "phon": "УО-тэр",
+   "ex_en": "Cold water, please.",
+   "ex_ru": "Холодную воду, пожалуйста.",
+   "tip_ru": "В США 't' звучит мягко, почти как 'д'."
+  },
+  {
+   "id": "m1-survival-05",
+   "month": 1,
+   "track": "survival",
+   "topic_ru": "Согласие",
+   "en": "Yes",
+   "ru": "Да",
+   "phon": "ЙЕС",
+   "ex_en": "Yes, I understand.",
+   "ex_ru": "Да, я понимаю.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m1-survival-06",
+   "month": 1,
+   "track": "survival",
+   "topic_ru": "Отказ",
+   "en": "No",
+   "ru": "Нет",
+   "phon": "НОУ",
+   "ex_en": "No, thanks.",
+   "ex_ru": "Нет, спасибо.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m1-survival-07",
+   "month": 1,
+   "track": "survival",
+   "topic_ru": "Помощь",
+   "en": "Help",
+   "ru": "Помощь / Помогите",
+   "phon": "ХЭЛП",
+   "ex_en": "I need help.",
+   "ex_ru": "Мне нужна помощь.",
+   "tip_ru": "Используй, если заблудился или нужна поддержка."
+  },
+  {
+   "id": "m1-survival-08",
+   "month": 1,
+   "track": "survival",
+   "topic_ru": "Навигация",
+   "en": "Where is...?",
+   "ru": "Где находится...?",
+   "phon": "УЭР из",
+   "ex_en": "Where is the bus?",
+   "ex_ru": "Где автобус?",
+   "tip_ru": "Главная фраза для поиска чего-либо."
+  },
+  {
+   "id": "m1-survival-09",
+   "month": 1,
+   "track": "survival",
+   "topic_ru": "Прощание",
+   "en": "Goodbye",
+   "ru": "До свидания",
+   "phon": "гуд-БАЙ",
+   "ex_en": "Goodbye, see you!",
+   "ex_ru": "До свидания, увидимся!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m1-waterpolo-01",
+   "month": 1,
+   "track": "waterpolo",
+   "topic_ru": "Инвентарь",
+   "en": "Ball",
+   "ru": "Мяч",
+   "phon": "БОЛ",
+   "ex_en": "Pass the ball!",
+   "ex_ru": "Пасуй мяч!",
+   "tip_ru": "Ватерпольный мяч."
+  },
+  {
+   "id": "m1-waterpolo-02",
+   "month": 1,
+   "track": "waterpolo",
+   "topic_ru": "Экипировка",
+   "en": "Cap",
+   "ru": "Шапочка",
+   "phon": "КЭП",
+   "ex_en": "Red cap for the goalie, please.",
+   "ex_ru": "Красную шапочку для вратаря, пожалуйста.",
+   "tip_ru": "Вратари играют в красных шапочках с номером 1 (и 13)."
+  },
+  {
+   "id": "m1-waterpolo-03",
+   "month": 1,
+   "track": "waterpolo",
+   "topic_ru": "Бассейн",
+   "en": "Pool",
+   "ru": "Бассейн",
+   "phon": "ПУЛ",
+   "ex_en": "The pool is big.",
+   "ex_ru": "Бассейн большой.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m1-waterpolo-04",
+   "month": 1,
+   "track": "waterpolo",
+   "topic_ru": "Игровое действие",
+   "en": "Pass",
+   "ru": "Пас / Передача",
+   "phon": "ПЭС",
+   "ex_en": "Good pass!",
+   "ex_ru": "Хороший пас!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m1-waterpolo-05",
+   "month": 1,
+   "track": "waterpolo",
+   "topic_ru": "Игровое действие",
+   "en": "Shoot",
+   "ru": "Бросай / Бросок",
+   "phon": "ШУТ",
+   "ex_en": "Shoot now!",
+   "ex_ru": "Бросай сейчас!",
+   "tip_ru": "Команда к броску по воротам."
+  },
+  {
+   "id": "m1-waterpolo-06",
+   "month": 1,
+   "track": "waterpolo",
+   "topic_ru": "Счет",
+   "en": "Goal",
+   "ru": "Гол",
+   "phon": "ГОУЛ",
+   "ex_en": "Nice goal!",
+   "ex_ru": "Красивый гол!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m1-waterpolo-07",
+   "month": 1,
+   "track": "waterpolo",
+   "topic_ru": "Персонал",
+   "en": "Coach",
+   "ru": "Тренер",
+   "phon": "КОУЧ",
+   "ex_en": "Thank you, Coach!",
+   "ex_ru": "Спасибо, тренер!",
+   "tip_ru": "В США к тренеру обращаются именно так: Coach!"
+  },
+  {
+   "id": "m1-waterpolo-08",
+   "month": 1,
+   "track": "waterpolo",
+   "topic_ru": "Команда",
+   "en": "Team",
+   "ru": "Команда",
+   "phon": "ТИМ",
+   "ex_en": "Great team!",
+   "ex_ru": "Отличная команда!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m1-waterpolo-09",
+   "month": 1,
+   "track": "waterpolo",
+   "topic_ru": "Результат",
+   "en": "Win",
+   "ru": "Победа / Побеждать",
+   "phon": "УИН",
+   "ex_en": "We win today!",
+   "ex_ru": "Мы побеждаем сегодня!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m1-peers-01",
+   "month": 1,
+   "track": "peers",
+   "topic_ru": "Знакомство",
+   "en": "I am Kirill",
+   "ru": "Я Кирилл",
+   "phon": "АЙ эм ки-РИЛ",
+   "ex_en": "Hi, I am Kirill.",
+   "ex_ru": "Привет, я Кирилл.",
+   "tip_ru": "Самое простое представление."
+  },
+  {
+   "id": "m1-peers-02",
+   "month": 1,
+   "track": "peers",
+   "topic_ru": "Сленг",
+   "en": "Bro",
+   "ru": "Бро / Брат",
+   "phon": "БРОУ",
+   "ex_en": "Hey bro!",
+   "ex_ru": "Эй, бро!",
+   "tip_ru": "Популярное обращение среди парней-подростков."
+  },
+  {
+   "id": "m1-peers-03",
+   "month": 1,
+   "track": "peers",
+   "topic_ru": "Оценка",
+   "en": "Cool",
+   "ru": "Круто / Классно",
+   "phon": "КУЛ",
+   "ex_en": "That is cool!",
+   "ex_ru": "Это круто!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m1-peers-04",
+   "month": 1,
+   "track": "peers",
+   "topic_ru": "Знакомство",
+   "en": "Nice to meet you",
+   "ru": "Приятно познакомиться",
+   "phon": "НАЙС ту МИТ ю",
+   "ex_en": "Nice to meet you, man.",
+   "ex_ru": "Приятно познакомиться, чувак.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m1-peers-05",
+   "month": 1,
+   "track": "peers",
+   "topic_ru": "Согласие",
+   "en": "Okay",
+   "ru": "Хорошо / Ладно",
+   "phon": "оу-КЕЙ",
+   "ex_en": "Okay, no problem.",
+   "ex_ru": "Хорошо, без проблем.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m1-peers-06",
+   "month": 1,
+   "track": "peers",
+   "topic_ru": "Прощание",
+   "en": "See ya",
+   "ru": "Увидимся",
+   "phon": "СИ йа",
+   "ex_en": "See ya tomorrow!",
+   "ex_ru": "Увидимся завтра!",
+   "tip_ru": "Разговорный вариант 'See you'."
+  },
+  {
+   "id": "m1-peers-07",
+   "month": 1,
+   "track": "peers",
+   "topic_ru": "Непонимание",
+   "en": "What?",
+   "ru": "Что?",
+   "phon": "УОТ",
+   "ex_en": "What did you say?",
+   "ex_ru": "Что ты сказал?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m1-peers-08",
+   "month": 1,
+   "track": "peers",
+   "topic_ru": "Сленг",
+   "en": "Dude",
+   "ru": "Чувак / Чувак",
+   "phon": "ДЮД",
+   "ex_en": "What's up, dude?",
+   "ex_ru": "Как дела, чувак?",
+   "tip_ru": "Очень популярно в США."
+  },
+  {
+   "id": "m1-peers-09",
+   "month": 1,
+   "track": "peers",
+   "topic_ru": "Вежливость",
+   "en": "Sorry",
+   "ru": "Извини / Извините",
+   "phon": "СО-ри",
+   "ex_en": "Sorry, my bad.",
+   "ex_ru": "Извини, моя вина.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-survival-01",
+   "month": 2,
+   "track": "survival",
+   "topic_ru": "Желание",
+   "en": "I want...",
+   "ru": "Я хочу...",
+   "phon": "АЙ УОНТ",
+   "ex_en": "I want water, please.",
+   "ex_ru": "Я хочу воды, пожалуйста.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-survival-02",
+   "month": 2,
+   "track": "survival",
+   "topic_ru": "Магазин/Цены",
+   "en": "How much is this?",
+   "ru": "Сколько это стоит?",
+   "phon": "ХАУ МАЧ из ДИС",
+   "ex_en": "How much is this drink?",
+   "ex_ru": "Сколько стоит этот напиток?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-survival-03",
+   "month": 2,
+   "track": "survival",
+   "topic_ru": "Транспорт",
+   "en": "Where is the bus stop?",
+   "ru": "Где автобусная остановка?",
+   "phon": "УЭР из дэ БАС стоп",
+   "ex_en": "Excuse me, where is the bus stop?",
+   "ex_ru": "Извините, где автобусная остановка?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-survival-04",
+   "month": 2,
+   "track": "survival",
+   "topic_ru": "Еда",
+   "en": "I am hungry",
+   "ru": "Я голоден",
+   "phon": "АЙ эм ХАН-гри",
+   "ex_en": "I am hungry after training.",
+   "ex_ru": "Я голоден после тренировки.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-survival-05",
+   "month": 2,
+   "track": "survival",
+   "topic_ru": "Магазины",
+   "en": "Store",
+   "ru": "Магазин",
+   "phon": "СТОР",
+   "ex_en": "Where is the grocery store?",
+   "ex_ru": "Где продуктовый магазин?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-survival-06",
+   "month": 2,
+   "track": "survival",
+   "topic_ru": "Транспорт",
+   "en": "Ticket",
+   "ru": "Билет",
+   "phon": "ТИ-кит",
+   "ex_en": "One ticket, please.",
+   "ex_ru": "Один билет, пожалуйста.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-survival-07",
+   "month": 2,
+   "track": "survival",
+   "topic_ru": "Транспорт",
+   "en": "Bus",
+   "ru": "Автобус",
+   "phon": "БАС",
+   "ex_en": "Is this bus going to the pool?",
+   "ex_ru": "Этот автобус едет к бассейну?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-survival-08",
+   "month": 2,
+   "track": "survival",
+   "topic_ru": "Быт",
+   "en": "Bathroom",
+   "ru": "Туалет / Ванная",
+   "phon": "БЭС-рум",
+   "ex_en": "Where is the bathroom?",
+   "ex_ru": "Где туалет?",
+   "tip_ru": "В США туалет в общественных местах чаще называют bathroom или restroom."
+  },
+  {
+   "id": "m2-survival-09",
+   "month": 2,
+   "track": "survival",
+   "topic_ru": "Еда",
+   "en": "Food",
+   "ru": "Еда",
+   "phon": "ФУД",
+   "ex_en": "Good food here.",
+   "ex_ru": "Здесь хорошая еда.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-waterpolo-01",
+   "month": 2,
+   "track": "waterpolo",
+   "topic_ru": "Позиции",
+   "en": "Goalkeeper",
+   "ru": "Вратарь",
+   "phon": "ГОУЛ-ки-пэр",
+   "ex_en": "I'm a water polo goalkeeper, cap number 1.",
+   "ex_ru": "Я вратарь в водном поло, шапочка номер 1.",
+   "tip_ru": "Твоя позиция! Коротко вратаря называют goalie."
+  },
+  {
+   "id": "m2-waterpolo-02",
+   "month": 2,
+   "track": "waterpolo",
+   "topic_ru": "Позиции",
+   "en": "Goalie",
+   "ru": "Вратарь",
+   "phon": "ГОУ-ли",
+   "ex_en": "Our goalie made a great save.",
+   "ex_ru": "Наш вратарь сделал отличный сейв.",
+   "tip_ru": "Goalie — разговорное «вратарь». Save — спасение / отбитый бросок."
+  },
+  {
+   "id": "m2-waterpolo-03",
+   "month": 2,
+   "track": "waterpolo",
+   "topic_ru": "Позиции",
+   "en": "Driver",
+   "ru": "Подвижный нападающий / Драйвер",
+   "phon": "ДРАЙ-вэр",
+   "ex_en": "He is a fast driver.",
+   "ex_ru": "Он быстрый драйвер.",
+   "tip_ru": "Игрок периметра, совершающий проходы."
+  },
+  {
+   "id": "m2-waterpolo-04",
+   "month": 2,
+   "track": "waterpolo",
+   "topic_ru": "Номера",
+   "en": "Cap number 1",
+   "ru": "Шапочка номер 1",
+   "phon": "КЭП НАМ-бэр УАН",
+   "ex_en": "I am cap number 1.",
+   "ex_ru": "Мой номер шапочки — 1.",
+   "tip_ru": "Номер 1 — шапочка основного вратаря."
+  },
+  {
+   "id": "m2-waterpolo-05",
+   "month": 2,
+   "track": "waterpolo",
+   "topic_ru": "Похвала",
+   "en": "Good job",
+   "ru": "Молодец / Хорошая работа",
+   "phon": "ГУД джоб",
+   "ex_en": "Good job, team!",
+   "ex_ru": "Молодцы, команда!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-waterpolo-06",
+   "month": 2,
+   "track": "waterpolo",
+   "topic_ru": "Упражнения",
+   "en": "Swim fast",
+   "ru": "Плыви быстро",
+   "phon": "СУИМ фэст",
+   "ex_en": "Goalie, swim fast to the ball!",
+   "ex_ru": "Вратарь, быстро плыви к мячу!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-waterpolo-07",
+   "month": 2,
+   "track": "waterpolo",
+   "topic_ru": "Техника паса",
+   "en": "Dry pass",
+   "ru": "Пас в руку (сухой пас)",
+   "phon": "ДРАЙ пэс",
+   "ex_en": "Give me a dry pass.",
+   "ex_ru": "Дай мне пас прямо в руку.",
+   "tip_ru": "Пас без касания воды."
+  },
+  {
+   "id": "m2-waterpolo-08",
+   "month": 2,
+   "track": "waterpolo",
+   "topic_ru": "Техника паса",
+   "en": "Wet pass",
+   "ru": "Пас на воду",
+   "phon": "УЭТ пэс",
+   "ex_en": "Make a wet pass for the center.",
+   "ex_ru": "Сделай пас на воду для центрального нападающего.",
+   "tip_ru": "Пас, падающий перед игроком на воду."
+  },
+  {
+   "id": "m2-waterpolo-09",
+   "month": 2,
+   "track": "waterpolo",
+   "topic_ru": "Правила",
+   "en": "Foul",
+   "ru": "Фол / Нарушение",
+   "phon": "ФАУЛ",
+   "ex_en": "Ordinary foul!",
+   "ex_ru": "Простой фол!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-peers-01",
+   "month": 2,
+   "track": "peers",
+   "topic_ru": "Приветствие",
+   "en": "What's up?",
+   "ru": "Как дела? / Что нового?",
+   "phon": "УОТС-ап",
+   "ex_en": "Hey man, what's up?",
+   "ex_ru": "Эй чувак, как дела?",
+   "tip_ru": "Самое частое неофициальное приветствие."
+  },
+  {
+   "id": "m2-peers-02",
+   "month": 2,
+   "track": "peers",
+   "topic_ru": "Знакомство",
+   "en": "My name is Kirill",
+   "ru": "Меня зовут Кирилл",
+   "phon": "МАЙ нейм из ки-РИЛ",
+   "ex_en": "My name is Kirill, I'm from Russia.",
+   "ex_ru": "Меня зовут Кирилл, я из России.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-peers-03",
+   "month": 2,
+   "track": "peers",
+   "topic_ru": "Разговор",
+   "en": "I play water polo",
+   "ru": "Я играю в водное поло",
+   "phon": "АЙ плей УО-тэр ПОУ-лоу",
+   "ex_en": "I play water polo every day.",
+   "ex_ru": "Я играю в водное поло каждый день.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-peers-04",
+   "month": 2,
+   "track": "peers",
+   "topic_ru": "Разговор",
+   "en": "How are you?",
+   "ru": "Как ты?",
+   "phon": "ХАУ ар ю",
+   "ex_en": "Hi! How are you doing?",
+   "ex_ru": "Привет! Как поживаешь?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-peers-05",
+   "month": 2,
+   "track": "peers",
+   "topic_ru": "Язык",
+   "en": "I speak a little English",
+   "ru": "Я немного говорю по-английски",
+   "phon": "АЙ спик э ЛИТ-л ИНГ-лиш",
+   "ex_en": "Sorry, I speak a little English.",
+   "ex_ru": "Извини, я немного говорю по-английски.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-peers-06",
+   "month": 2,
+   "track": "peers",
+   "topic_ru": "Призыв",
+   "en": "Let's go!",
+   "ru": "Погнали! / Пошли!",
+   "phon": "ЛЕТС ГОУ",
+   "ex_en": "Let's go to the gym!",
+   "ex_ru": "Погнали в зал!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-peers-07",
+   "month": 2,
+   "track": "peers",
+   "topic_ru": "Сленг",
+   "en": "Yeah",
+   "ru": "Да / Ага",
+   "phon": "ЙЕА",
+   "ex_en": "Yeah, sure!",
+   "ex_ru": "Да, конечно!",
+   "tip_ru": "Разговорная форма 'Yes'."
+  },
+  {
+   "id": "m2-peers-08",
+   "month": 2,
+   "track": "peers",
+   "topic_ru": "Ответ",
+   "en": "No problem",
+   "ru": "Без проблем",
+   "phon": "НОУ ПРОБ-лем",
+   "ex_en": "Thanks! — No problem!",
+   "ex_ru": "Спасибо! — Без проблем!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m2-peers-09",
+   "month": 2,
+   "track": "peers",
+   "topic_ru": "Прощание",
+   "en": "Later!",
+   "ru": "До встречи! / Позже!",
+   "phon": "ЛЕЙ-тэр",
+   "ex_en": "See you later!",
+   "ex_ru": "Увидимся позже!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-survival-01",
+   "month": 3,
+   "track": "survival",
+   "topic_ru": "Кафе",
+   "en": "Can I have a burger?",
+   "ru": "Можно мне бургер?",
+   "phon": "КЭН ай хэв э БЁР-гэр",
+   "ex_en": "Can I have a burger and fries?",
+   "ex_ru": "Можно мне бургер и картошку фри?",
+   "tip_ru": "Вежливый способ заказать еду."
+  },
+  {
+   "id": "m3-survival-02",
+   "month": 3,
+   "track": "survival",
+   "topic_ru": "Аптека",
+   "en": "Where is the pharmacy?",
+   "ru": "Где аптека?",
+   "phon": "УЭР из дэ ФАР-ма-си",
+   "ex_en": "Excuse me, where is the pharmacy?",
+   "ex_ru": "Извините, где аптека?",
+   "tip_ru": "В США аптеку часто называют pharmacy или drugstore."
+  },
+  {
+   "id": "m3-survival-03",
+   "month": 3,
+   "track": "survival",
+   "topic_ru": "Связь/SIM",
+   "en": "I need a SIM card",
+   "ru": "Мне нужна SIM-карта",
+   "phon": "АЙ нид э СИМ кард",
+   "ex_en": "Hello, I need a SIM card for my phone.",
+   "ex_ru": "Здравствуйте, мне нужна SIM-карта для телефона.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-survival-04",
+   "month": 3,
+   "track": "survival",
+   "topic_ru": "Жилье",
+   "en": "I live here",
+   "ru": "Я живу здесь",
+   "phon": "АЙ лив хир",
+   "ex_en": "I live in the team dorm.",
+   "ex_ru": "Я живу в общежитии команды.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-survival-05",
+   "month": 3,
+   "track": "survival",
+   "topic_ru": "Обращение",
+   "en": "Excuse me",
+   "ru": "Извините (для привлечения внимания)",
+   "phon": "ик-СКЬЮЗ ми",
+   "ex_en": "Excuse me, where is the pool?",
+   "ex_ru": "Извините, где бассейн?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-survival-06",
+   "month": 3,
+   "track": "survival",
+   "topic_ru": "Помощь",
+   "en": "Can you help me?",
+   "ru": "Можете мне помочь?",
+   "phon": "КЭН ю хэлп ми",
+   "ex_en": "Can you help me find this address?",
+   "ex_ru": "Можете помочь мне найти этот адрес?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-survival-07",
+   "month": 3,
+   "track": "survival",
+   "topic_ru": "Проблема",
+   "en": "I lost my bag",
+   "ru": "Я потерял свою сумку",
+   "phon": "АЙ лост май бэг",
+   "ex_en": "Help, I lost my gear bag.",
+   "ex_ru": "Помогите, я потерял сумку с экипировкой.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-survival-08",
+   "month": 3,
+   "track": "survival",
+   "topic_ru": "Транспорт",
+   "en": "Train station",
+   "ru": "Вокзал / Станция поездов",
+   "phon": "ТРЕЙН СТЕЙ-шэн",
+   "ex_en": "Where is the train station?",
+   "ex_ru": "Где железнодорожный вокзал?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-survival-09",
+   "month": 3,
+   "track": "survival",
+   "topic_ru": "Оплата",
+   "en": "Cash or card?",
+   "ru": "Наличные или карта?",
+   "phon": "КЭШ ор КАРД",
+   "ex_en": "Do you accept cash or card?",
+   "ex_ru": "Вы принимаете наличные или карту?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-waterpolo-01",
+   "month": 3,
+   "track": "waterpolo",
+   "topic_ru": "Техника",
+   "en": "Eggbeater",
+   "ru": "Эггбитер — ватерпольная работа ног на месте",
+   "phon": "ЭГ-би-тэр",
+   "ex_en": "Work harder on your eggbeater kick!",
+   "ex_ru": "Работай усерднее ногами (эггбитером)!",
+   "tip_ru": "Основная ватерпольная работа ног для удержания на воде."
+  },
+  {
+   "id": "m3-waterpolo-02",
+   "month": 3,
+   "track": "waterpolo",
+   "topic_ru": "Правила",
+   "en": "Exclusion foul",
+   "ru": "Удаление (на 20 сек)",
+   "phon": "ик-СКЛУ-жэн ФАУЛ",
+   "ex_en": "Blue cap number 4, exclusion foul!",
+   "ex_ru": "Синяя шапочка номер 4, удаление!",
+   "tip_ru": "Удаление игрока за грубое нарушение."
+  },
+  {
+   "id": "m3-waterpolo-03",
+   "month": 3,
+   "track": "waterpolo",
+   "topic_ru": "Тактика",
+   "en": "Man-up",
+   "ru": "Численное преимущество / Большинство (6 на 5)",
+   "phon": "МЭН-ап",
+   "ex_en": "We have a man-up situation!",
+   "ex_ru": "У нас розыгрыш большинства!",
+   "tip_ru": "Также часто называется '6 on 5'."
+  },
+  {
+   "id": "m3-waterpolo-04",
+   "month": 3,
+   "track": "waterpolo",
+   "topic_ru": "Вратарь",
+   "en": "Outlet pass",
+   "ru": "Первый пас вратаря в контратаку",
+   "phon": "АУТ-лет ПЭС",
+   "ex_en": "Great outlet pass, goalie!",
+   "ex_ru": "Отличный первый пас, вратарь!",
+   "tip_ru": "Outlet pass — пас вратаря после сейва, с него начинается контратака."
+  },
+  {
+   "id": "m3-waterpolo-05",
+   "month": 3,
+   "track": "waterpolo",
+   "topic_ru": "Вратарь",
+   "en": "Near post / Far post",
+   "ru": "Ближняя штанга / Дальняя штанга",
+   "phon": "НИР ПОУСТ / ФАР ПОУСТ",
+   "ex_en": "Cover the near post!",
+   "ex_ru": "Закрой ближнюю штангу!",
+   "tip_ru": "Post — штанга ворот."
+  },
+  {
+   "id": "m3-waterpolo-06",
+   "month": 3,
+   "track": "waterpolo",
+   "topic_ru": "Игра",
+   "en": "Timeout",
+   "ru": "Тайм-аут",
+   "phon": "ТАЙМ-аут",
+   "ex_en": "Coach called a timeout.",
+   "ex_ru": "Тренер взял тайм-аут.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-waterpolo-07",
+   "month": 3,
+   "track": "waterpolo",
+   "topic_ru": "Время",
+   "en": "Quarter",
+   "ru": "Период / Четверть",
+   "phon": "КУО-тэр",
+   "ex_en": "First quarter is over.",
+   "ex_ru": "Первый период окончен.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-waterpolo-08",
+   "month": 3,
+   "track": "waterpolo",
+   "topic_ru": "Судейство",
+   "en": "Ref",
+   "ru": "Судья / Рефери",
+   "phon": "РЕФ",
+   "ex_en": "Listen to the ref!",
+   "ex_ru": "Слушай судью!",
+   "tip_ru": "Сокращение от referee."
+  },
+  {
+   "id": "m3-waterpolo-09",
+   "month": 3,
+   "track": "waterpolo",
+   "topic_ru": "Вратарь",
+   "en": "5-meter penalty",
+   "ru": "Пенальти с 5 метров",
+   "phon": "ФАЙВ-ми-тэр ПЭ-нэл-ти",
+   "ex_en": "Get ready, 5-meter penalty!",
+   "ex_ru": "Приготовься, пенальти с 5 метров!",
+   "tip_ru": "Также говорят penalty shot."
+  },
+  {
+   "id": "m3-peers-01",
+   "month": 3,
+   "track": "peers",
+   "topic_ru": "Вопрос",
+   "en": "Are you ready?",
+   "ru": "Ты готов?",
+   "phon": "АР ю РЕ-ди",
+   "ex_en": "Are you ready for practice?",
+   "ex_ru": "Ты готов к тренировке?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-peers-02",
+   "month": 3,
+   "track": "peers",
+   "topic_ru": "Эмоция",
+   "en": "That's awesome",
+   "ru": "Это потрясающе / Очень круто",
+   "phon": "ДЭТС О-сам",
+   "ex_en": "You scored? That's awesome!",
+   "ex_ru": "Ты забил? Это круто!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-peers-03",
+   "month": 3,
+   "track": "peers",
+   "topic_ru": "Переписка",
+   "en": "Text me",
+   "ru": "Напиши мне",
+   "phon": "ТЕКСТ ми",
+   "ex_en": "Text me after training.",
+   "ex_ru": "Напиши мне после тренировки.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-peers-04",
+   "month": 3,
+   "track": "peers",
+   "topic_ru": "Соцсети",
+   "en": "What's your Instagram?",
+   "ru": "Какой у тебя Инстаграм?",
+   "phon": "УОТС юэр ИН-ста-грэм",
+   "ex_en": "Hey bro, what's your Instagram?",
+   "ex_ru": "Эй бро, какой у тебя Инстаграм?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-peers-05",
+   "month": 3,
+   "track": "peers",
+   "topic_ru": "Состояние",
+   "en": "I'm tired",
+   "ru": "Я устал",
+   "phon": "АЙМ ТАЙ-ард",
+   "ex_en": "I'm so tired after gym.",
+   "ex_ru": "Я так устал после зала.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-peers-06",
+   "month": 3,
+   "track": "peers",
+   "topic_ru": "Раздевалка",
+   "en": "Locker room",
+   "ru": "Раздевалка",
+   "phon": "ЛО-кэр РУМ",
+   "ex_en": "See you in the locker room.",
+   "ex_ru": "Увидимся в раздевалке.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-peers-07",
+   "month": 3,
+   "track": "peers",
+   "topic_ru": "Удивление",
+   "en": "No way!",
+   "ru": "Не может быть! / Да ладно!",
+   "phon": "НОУ УЭЙ",
+   "ex_en": "No way! We won?",
+   "ex_ru": "Да ладно! Мы выиграли?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-peers-08",
+   "month": 3,
+   "track": "peers",
+   "topic_ru": "Понимание",
+   "en": "Got it",
+   "ru": "Понял / Принял",
+   "phon": "ГОТ ит",
+   "ex_en": "Pass to the wing. — Got it!",
+   "ex_ru": "Пасуй на край. — Понял!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m3-peers-09",
+   "month": 3,
+   "track": "peers",
+   "topic_ru": "Непонимание",
+   "en": "I don't understand",
+   "ru": "Я не понимаю",
+   "phon": "АЙ ДОУНТ ан-дэр-СТЭНД",
+   "ex_en": "Sorry, I don't understand this word.",
+   "ex_ru": "Извините, я не понимаю это слово.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-survival-01",
+   "month": 4,
+   "track": "survival",
+   "topic_ru": "Здоровье",
+   "en": "I have a headache",
+   "ru": "У меня болит голова",
+   "phon": "АЙ хэв э ХЕД-ейк",
+   "ex_en": "I have a headache today.",
+   "ex_ru": "У меня сегодня болит голова.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-survival-02",
+   "month": 4,
+   "track": "survival",
+   "topic_ru": "Травмы",
+   "en": "My ankle hurts",
+   "ru": "У меня болит лодыжка",
+   "phon": "МАЙ ЭНГ-кл хёртс",
+   "ex_en": "Coach, my ankle hurts after jumping.",
+   "ex_ru": "Тренер, у меня болит лодыжка после прыжков.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-survival-03",
+   "month": 4,
+   "track": "survival",
+   "topic_ru": "Интернет",
+   "en": "Is there Wi-Fi here?",
+   "ru": "Здесь есть Wi-Fi?",
+   "phon": "из ДЭР УАЙ-фай хир",
+   "ex_en": "Excuse me, is there Wi-Fi here?",
+   "ex_ru": "Извините, здесь есть Wi-Fi?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-survival-04",
+   "month": 4,
+   "track": "survival",
+   "topic_ru": "Транспорт",
+   "en": "Which train goes to the center?",
+   "ru": "Какой поезд едет в центр?",
+   "phon": "УИЧ трейн ГОУЗ ту СЭН-тэр",
+   "ex_en": "Which train goes to the city center?",
+   "ex_ru": "Какой поезд едет в центр города?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-survival-05",
+   "month": 4,
+   "track": "survival",
+   "topic_ru": "Банк",
+   "en": "I need to open a bank account",
+   "ru": "Мне нужно открыть счет в банке",
+   "phon": "АЙ нид ту ОУ-пэн э БЭНГК э-КАУНТ",
+   "ex_en": "Hello, I need to open a bank account.",
+   "ex_ru": "Здравствуйте, мне нужно открыть банковский счет.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-survival-06",
+   "month": 4,
+   "track": "survival",
+   "topic_ru": "Транспорт",
+   "en": "I missed my bus",
+   "ru": "Я опоздал на автобус",
+   "phon": "АЙ мист май БАС",
+   "ex_en": "Sorry I'm late, I missed my bus.",
+   "ex_ru": "Извините за опоздание, я пропустил свой автобус.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-survival-07",
+   "month": 4,
+   "track": "survival",
+   "topic_ru": "Магазин",
+   "en": "Can I pay by card?",
+   "ru": "Могу я оплатить картой?",
+   "phon": "КЭН ай пей бай КАРД",
+   "ex_en": "Can I pay by credit card here?",
+   "ex_ru": "Могу я оплатить здесь кредитной картой?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-survival-08",
+   "month": 4,
+   "track": "survival",
+   "topic_ru": "Транспорт",
+   "en": "Where can I buy a ticket?",
+   "ru": "Где я могу купить билет?",
+   "phon": "УЭР кэн ай бай э ТИ-кит",
+   "ex_en": "Where can I buy a subway ticket?",
+   "ex_ru": "Где я могу купить билет на метро?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-survival-09",
+   "month": 4,
+   "track": "survival",
+   "topic_ru": "Навигация",
+   "en": "How do I get to the pool?",
+   "ru": "Как мне добраться до бассейна?",
+   "phon": "ХАУ ду ай гет ту дэ ПУЛ",
+   "ex_en": "Excuse me, how do I get to the pool?",
+   "ex_ru": "Извините, как мне добраться до бассейна?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-waterpolo-01",
+   "month": 4,
+   "track": "waterpolo",
+   "topic_ru": "Вратарь",
+   "en": "Skip shot",
+   "ru": "Бросок с отскоком от воды",
+   "phon": "СКИП ШОТ",
+   "ex_en": "Watch out for the skip shot!",
+   "ex_ru": "Осторожно, бросок с отскоком!",
+   "tip_ru": "Мяч отскакивает от воды перед воротами."
+  },
+  {
+   "id": "m4-waterpolo-02",
+   "month": 4,
+   "track": "waterpolo",
+   "topic_ru": "Вратарь",
+   "en": "Lob shot",
+   "ru": "Навес / Бросок «парашютом»",
+   "phon": "ЛОБ ШОТ",
+   "ex_en": "Watch the lob!",
+   "ex_ru": "Смотри навес!",
+   "tip_ru": "Бросок по высокой дуге через вышедшего вратаря."
+  },
+  {
+   "id": "m4-waterpolo-03",
+   "month": 4,
+   "track": "waterpolo",
+   "topic_ru": "Тренер",
+   "en": "Keep your legs moving",
+   "ru": "Не останавливай ноги",
+   "phon": "КИП юэр ЛЕГЗ МУ-винг",
+   "ex_en": "Keep your legs moving on defense!",
+   "ex_ru": "Работай ногами без остановки в защите!",
+   "tip_ru": "Постоянный призыв работать эггбитером."
+  },
+  {
+   "id": "m4-waterpolo-04",
+   "month": 4,
+   "track": "waterpolo",
+   "topic_ru": "Вратарь",
+   "en": "I got near post!",
+   "ru": "Беру ближнюю!",
+   "phon": "АЙ ГАТ НИР ПОУСТ",
+   "ex_en": "I got near post! You take the far one!",
+   "ex_ru": "Беру ближнюю! Ты бери дальнюю!",
+   "tip_ru": "Так вратарь подсказывает защитникам, какой угол закрывает."
+  },
+  {
+   "id": "m4-waterpolo-05",
+   "month": 4,
+   "track": "waterpolo",
+   "topic_ru": "Защита",
+   "en": "Block the shot",
+   "ru": "Заблокируй бросок",
+   "phon": "БЛОК дэ ШОТ",
+   "ex_en": "Put hands up and block the shot!",
+   "ex_ru": "Подними руки и заблокируй бросок!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-waterpolo-06",
+   "month": 4,
+   "track": "waterpolo",
+   "topic_ru": "Вратарь",
+   "en": "Field block",
+   "ru": "Блок полевого игрока",
+   "phon": "ФИЛД БЛОК",
+   "ex_en": "Nice field block!",
+   "ex_ru": "Отличный блок!",
+   "tip_ru": "Когда защитник перед воротами блокирует бросок."
+  },
+  {
+   "id": "m4-waterpolo-07",
+   "month": 4,
+   "track": "waterpolo",
+   "topic_ru": "Вратарь",
+   "en": "Shot clock!",
+   "ru": "Время владения!",
+   "phon": "ШОТ КЛОК",
+   "ex_en": "Shot clock! Five seconds!",
+   "ex_ru": "Время владения! Пять секунд!",
+   "tip_ru": "Вратарь часто подсказывает команде, сколько осталось на атаку."
+  },
+  {
+   "id": "m4-waterpolo-08",
+   "month": 4,
+   "track": "waterpolo",
+   "topic_ru": "Вратарь",
+   "en": "Clear the lane!",
+   "ru": "Открой обзор! / Уйди с линии броска!",
+   "phon": "КЛИР дэ ЛЭЙН",
+   "ex_en": "Clear the lane, I can't see the ball!",
+   "ex_ru": "Уйди с линии, я не вижу мяч!",
+   "tip_ru": "Просьба защитнику не закрывать вратарю обзор."
+  },
+  {
+   "id": "m4-waterpolo-09",
+   "month": 4,
+   "track": "waterpolo",
+   "topic_ru": "Игра",
+   "en": "Good assist",
+   "ru": "Отличный голевой пас",
+   "phon": "ГУД э-СИСТ",
+   "ex_en": "Great goal and good assist!",
+   "ex_ru": "Отличный гол и прекрасный результативный пас!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-peers-01",
+   "month": 4,
+   "track": "peers",
+   "topic_ru": "Просьба повторить",
+   "en": "Could you say that again?",
+   "ru": "Не мог бы ты сказать это еще раз?",
+   "phon": "КУД ю СЕЙ дэт э-ГЕН",
+   "ex_en": "Sorry, could you say that again?",
+   "ex_ru": "Извини, не мог бы ты повторить?",
+   "tip_ru": "Вежливая просьба повторить сказанное."
+  },
+  {
+   "id": "m4-peers-02",
+   "month": 4,
+   "track": "peers",
+   "topic_ru": "Общение",
+   "en": "What do you do after practice?",
+   "ru": "Что ты делаешь после тренировки?",
+   "phon": "УОТ ду ю ДУ ЭФ-тэр ПРЭК-тис",
+   "ex_en": "What do you do after practice today?",
+   "ex_ru": "Чем занимаешься сегодня после тренировки?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-peers-03",
+   "month": 4,
+   "track": "peers",
+   "topic_ru": "Еда со сверстниками",
+   "en": "Let's grab some food",
+   "ru": "Пошли перекусим",
+   "phon": "ЛЕТС ГРЭБ сам ФУД",
+   "ex_en": "I'm starving, let's grab some food.",
+   "ex_ru": "Я умираю с голоду, пошли перекусим.",
+   "tip_ru": "Очень ходовое подростковое выражение."
+  },
+  {
+   "id": "m4-peers-04",
+   "month": 4,
+   "track": "peers",
+   "topic_ru": "Сленг",
+   "en": "That's so crazy",
+   "ru": "Это безумие / Жесть",
+   "phon": "ДЭТС соу КРЕЙ-зи",
+   "ex_en": "You swam 5 km? That's so crazy!",
+   "ex_ru": "Ты проплыл 5 км? Это жесть!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-peers-05",
+   "month": 4,
+   "track": "peers",
+   "topic_ru": "Согласие",
+   "en": "I'm down for that",
+   "ru": "Я за / Я в теме",
+   "phon": "АЙМ ДАУН фор дэт",
+   "ex_en": "Pizza tonight? — I'm down for that!",
+   "ex_ru": "Пицца вечером? — Я только за!",
+   "tip_ru": "Очень популярный американский сленг."
+  },
+  {
+   "id": "m4-peers-06",
+   "month": 4,
+   "track": "peers",
+   "topic_ru": "Отказ",
+   "en": "I'm kinda busy",
+   "ru": "Я немного занят",
+   "phon": "АЙМ КАЙН-да БИ-зи",
+   "ex_en": "Sorry bro, I'm kinda busy now.",
+   "ex_ru": "Извини бро, я сейчас немного занят.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-peers-07",
+   "month": 4,
+   "track": "peers",
+   "topic_ru": "Поддержка",
+   "en": "Don't worry about it",
+   "ru": "Не переживай из-за этого",
+   "phon": "ДОУНТ УО-ри э-БАУТ ит",
+   "ex_en": "Made a mistake? Don't worry about it!",
+   "ex_ru": "Ошибся? Не переживай из-за этого!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-peers-08",
+   "month": 4,
+   "track": "peers",
+   "topic_ru": "Планы",
+   "en": "What's the plan?",
+   "ru": "Какой план?",
+   "phon": "УОТС дэ ПЛЭН",
+   "ex_en": "So guys, what's the plan for Sunday?",
+   "ex_ru": "Ребята, какой план на воскресенье?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m4-peers-09",
+   "month": 4,
+   "track": "peers",
+   "topic_ru": "Показ",
+   "en": "Check this out",
+   "ru": "Зацени / Посмотри на это",
+   "phon": "ЧЕК дис АУТ",
+   "ex_en": "Check this out, nice video!",
+   "ex_ru": "Зацени, классное видео!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m5-survival-01",
+   "month": 5,
+   "track": "survival",
+   "topic_ru": "Врач/Травма",
+   "en": "My shoulder hurts when I throw",
+   "ru": "У меня болит плечо, когда я бросаю",
+   "phon": "МАЙ ШОУЛ-дэр хёртс УЭН ай ШУТ",
+   "ex_en": "Doctor, my shoulder hurts when I throw the ball.",
+   "ex_ru": "Доктор, у меня болит плечо, когда я делал бросок.",
+   "tip_ru": "Частая проблема вратарей — нагрузка на плечо при бросках."
+  },
+  {
+   "id": "m5-survival-02",
+   "month": 5,
+   "track": "survival",
+   "topic_ru": "Врач",
+   "en": "I need to see a doctor immediately",
+   "ru": "Мне нужно срочно к врачу",
+   "phon": "АЙ нид ту СИ э ДОК-тэр и-МИ-ди-ат-ли",
+   "ex_en": "I feel bad, I need to see a doctor immediately.",
+   "ex_ru": "Я плохо себя чувствую, мне нужно срочно к врачу.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m5-survival-03",
+   "month": 5,
+   "track": "survival",
+   "topic_ru": "Транспорт",
+   "en": "Could you explain how to refill this card?",
+   "ru": "Не могли бы вы объяснить, как пополнить эту карту?",
+   "phon": "КУД ю ик-СПЛЕЙН ХАУ ту ри-ФИЛ дис КАРД",
+   "ex_en": "Excuse me, could you explain how to refill this transit card?",
+   "ex_ru": "Извините, не могли бы вы объяснить, как пополнить проездную карту?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m5-survival-04",
+   "month": 5,
+   "track": "survival",
+   "topic_ru": "Быт",
+   "en": "My phone battery is dead",
+   "ru": "У меня разрядился телефон",
+   "phon": "МАЙ ФОУН БЭ-та-ри из ДЕД",
+   "ex_en": "Sorry, my phone battery is dead, can I use yours?",
+   "ex_ru": "Извини, у меня сел телефон, можно воспользоваться твоим?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m5-survival-05",
+   "month": 5,
+   "track": "survival",
+   "topic_ru": "Потеря вещи",
+   "en": "I think I left my jacket on the bus",
+   "ru": "Кажется, я оставил куртку в автобусе",
+   "phon": "АЙ СИНК ай лефт май ДЖЭ-кит он дэ БАС",
+   "ex_en": "I think I left my jacket on the bus this morning.",
+   "ex_ru": "Кажется, я оставил свою куртку в автобусе этим утром.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m5-survival-06",
+   "month": 5,
+   "track": "survival",
+   "topic_ru": "Навигация",
+   "en": "Can you show me on the map?",
+   "ru": "Можете показать мне на карте?",
+   "phon": "КЭН ю ШОУ ми он дэ МЭП",
+   "ex_en": "I'm lost, can you show me on the map?",
+   "ex_ru": "Я заблудился, можете показать мне на карте?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m5-survival-07",
+   "month": 5,
+   "track": "survival",
+   "topic_ru": "Еда/Аллергия",
+   "en": "Is this meal gluten-free?",
+   "ru": "Это блюдо без глютена?",
+   "phon": "из ДИС мил ГЛУ-тэн ФРИ",
+   "ex_en": "Excuse me, is this meal gluten-free?",
+   "ex_ru": "Извините, это блюдо без глютена?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m5-survival-08",
+   "month": 5,
+   "track": "survival",
+   "topic_ru": "Отель/Общежитие",
+   "en": "I'd like to extend my stay",
+   "ru": "Я хотел бы продлить свое проживание",
+   "phon": "АЙД ЛАЙК ту ик-СТЕНД май СТЕЙ",
+   "ex_en": "Hello, I'd like to extend my stay for two days.",
+   "ex_ru": "Здравствуйте, я бы хотел продлить свое проживание на два дня.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m5-survival-09",
+   "month": 5,
+   "track": "survival",
+   "topic_ru": "Деньги",
+   "en": "Where is the nearest ATM?",
+   "ru": "Где ближайший банкомат?",
+   "phon": "УЭР из дэ НИ-рист эй-ти-ЭМ",
+   "ex_en": "Excuse me, where is the nearest ATM?",
+   "ex_ru": "Извините, где ближайший банкомат?",
+   "tip_ru": "ATM — банкомат в США."
+  },
+  {
+   "id": "m5-waterpolo-01",
+   "month": 5,
+   "track": "waterpolo",
+   "topic_ru": "Вратарь",
+   "en": "Push out!",
+   "ru": "Выдавливай! / Выходи вперёд!",
+   "phon": "ПУШ АУТ",
+   "ex_en": "Push out and cut the angle!",
+   "ex_ru": "Выходи вперёд и сокращай угол!",
+   "tip_ru": "Вратарь выходит из ворот навстречу бросающему."
+  },
+  {
+   "id": "m5-waterpolo-02",
+   "month": 5,
+   "track": "waterpolo",
+   "topic_ru": "Вратарь",
+   "en": "Break! / Counter!",
+   "ru": "Убегаем в контратаку!",
+   "phon": "БРЭЙК / КАУН-тэр",
+   "ex_en": "Break! Counter! Swim!",
+   "ex_ru": "Убегаем! Контратака! Плывём!",
+   "tip_ru": "Крик вратаря после сейва — сигнал начинать контратаку."
+  },
+  {
+   "id": "m5-waterpolo-03",
+   "month": 5,
+   "track": "waterpolo",
+   "topic_ru": "Правила",
+   "en": "He got ejected for a hard foul",
+   "ru": "Его удалили за грубый фол",
+   "phon": "ХИ гот и-ДЖЕК-тид фор э ХАРД ФАУЛ",
+   "ex_en": "Their center got ejected for a hard foul.",
+   "ex_ru": "Их центрального нападающего удалили за грубый фол.",
+   "tip_ru": "Ejected — удален из игры."
+  },
+  {
+   "id": "m5-waterpolo-04",
+   "month": 5,
+   "track": "waterpolo",
+   "topic_ru": "Установка",
+   "en": "I'll call the defense from the goal",
+   "ru": "Я буду руководить защитой из ворот",
+   "phon": "АЙЛ КОЛ дэ ди-ФЕНС фром дэ ГОУЛ",
+   "ex_en": "Don't worry, coach, I'll call the defense from the goal.",
+   "ex_ru": "Не волнуйтесь, тренер, я буду руководить защитой из ворот.",
+   "tip_ru": "Вратарь видит всё поле и подсказывает защитникам."
+  },
+  {
+   "id": "m5-waterpolo-05",
+   "month": 5,
+   "track": "waterpolo",
+   "topic_ru": "Атака",
+   "en": "Outlet pass to the wing",
+   "ru": "Первый пас вратаря на край",
+   "phon": "АУТ-лет ПЭС ту дэ УИНГ",
+   "ex_en": "Make a quick outlet pass to the wing!",
+   "ex_ru": "Сделай быстрый первый пас на край!",
+   "tip_ru": "Wing — крайний нападающий / фланг."
+  },
+  {
+   "id": "m5-waterpolo-06",
+   "month": 5,
+   "track": "waterpolo",
+   "topic_ru": "Разбор игры",
+   "en": "We played great defense in the 4th quarter",
+   "ru": "Мы отлично сыграли в защите в 4-й четверти",
+   "phon": "УИ плейд ГРЕЙТ ди-ФЕНС ин дэ ФОРС КУО-тэр",
+   "ex_en": "Guys, we played great defense in the 4th quarter!",
+   "ex_ru": "Ребята, мы отлично сыграли в защите в четвертом периоде!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m5-waterpolo-07",
+   "month": 5,
+   "track": "waterpolo",
+   "topic_ru": "Вратарь",
+   "en": "Hold your position in the goal",
+   "ru": "Держи позицию в воротах",
+   "phon": "ХОУЛД юэр пэ-ЗИ-шэн ин дэ ГОУЛ",
+   "ex_en": "Don't jump early, hold your position in the goal!",
+   "ex_ru": "Не прыгай раньше времени, держи позицию в воротах!",
+   "tip_ru": "Совет не реагировать на ложный замах."
+  },
+  {
+   "id": "m5-waterpolo-08",
+   "month": 5,
+   "track": "waterpolo",
+   "topic_ru": "Подсказка",
+   "en": "Keep your head up when swimming",
+   "ru": "Держи голову над водой при плавании",
+   "phon": "КИП юэр ХЕД АП уэн СУИ-минг",
+   "ex_en": "Keep your head up when swimming with the ball!",
+   "ex_ru": "Держи голову вверху, когда плывешь с мячом!",
+   "tip_ru": "Ватерпольный кроль — плавание с поднятой головой."
+  },
+  {
+   "id": "m5-waterpolo-09",
+   "month": 5,
+   "track": "waterpolo",
+   "topic_ru": "Защита",
+   "en": "Put pressure on the ball",
+   "ru": "Оказывай давление на мяч / Дави на пасующего",
+   "phon": "ПУТ ПРЕ-шэр он дэ БОЛ",
+   "ex_en": "Press hard and put pressure on the ball!",
+   "ex_ru": "Прессингуй жестко и дави на игрока с мячом!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m5-peers-01",
+   "month": 5,
+   "track": "peers",
+   "topic_ru": "Просьба",
+   "en": "Speak a bit slower, please",
+   "ru": "Говори чуть медленнее, пожалуйста",
+   "phon": "СПИК э БИТ СЛО-уэр ПЛИЗ",
+   "ex_en": "I'm learning English, speak a bit slower, please.",
+   "ex_ru": "Я учу английский, говори чуть медленнее, пожалуйста.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m5-peers-02",
+   "month": 5,
+   "track": "peers",
+   "topic_ru": "Мнение",
+   "en": "To be honest, I'm exhausted",
+   "ru": "Честно говоря, я вымотан",
+   "phon": "ту би О-нист АЙМ иг-ЗО-стид",
+   "ex_en": "To be honest, I'm exhausted after double sessions.",
+   "ex_ru": "Честно говоря, я вымотан после двух тренировок в день.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m5-peers-03",
+   "month": 5,
+   "track": "peers",
+   "topic_ru": "Интересы",
+   "en": "What kind of music do you like?",
+   "ru": "Какая музыка тебе нравится?",
+   "phon": "УОТ КАЙНД ов МЮ-зик ду ю ЛАЙК",
+   "ex_en": "Hey Kirill, what kind of music do you like?",
+   "ex_ru": "Эй Кирилл, какая музыка тебе нравится?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m5-peers-04",
+   "month": 5,
+   "track": "peers",
+   "topic_ru": "Оценка",
+   "en": "He's really cool to hang out with",
+   "ru": "С ним реально круто проводить время",
+   "phon": "ХИЗ РИ-ли КУЛ ту ХЭНГ АУТ уиз",
+   "ex_en": "Meet Alex, he's really cool to hang out with.",
+   "ex_ru": "Познакомься с Алексом, с ним реально круто зависать.",
+   "tip_ru": "Hang out — проводить время / тусить."
+  },
+  {
+   "id": "m5-peers-05",
+   "month": 5,
+   "track": "peers",
+   "topic_ru": "Встреча",
+   "en": "Are we meeting before training?",
+   "ru": "Мы встречаемся до тренировки?",
+   "phon": "АР уи МИ-тинг би-ФОР ТРЕЙ-нинг",
+   "ex_en": "Are we meeting before training in the lobby?",
+   "ex_ru": "Мы встречаемся до тренировки в холле?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m5-peers-06",
+   "month": 5,
+   "track": "peers",
+   "topic_ru": "Впечатление",
+   "en": "That game was intense!",
+   "ru": "Эта игра была жесткой / напряженной!",
+   "phon": "ДЭТ ГЕЙМ уоз ин-ТЕНС",
+   "ex_en": "Man, that game was intense!",
+   "ex_ru": "Чувак, эта игра была капец напряженной!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m5-peers-07",
+   "month": 5,
+   "track": "peers",
+   "topic_ru": "Переспрос",
+   "en": "I didn't get what you said",
+   "ru": "Я не совсем понял, что ты сказал",
+   "phon": "АЙ ДИД-нт ГЕТ уот ю СЕД",
+   "ex_en": "Sorry bro, I didn't get what you said.",
+   "ex_ru": "Извини бро, я не уловил, что ты сказал.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m5-peers-08",
+   "month": 5,
+   "track": "peers",
+   "topic_ru": "Извинение",
+   "en": "My bad, I'll catch you later",
+   "ru": "Мой косяк, увидимся позже",
+   "phon": "МАЙ БЭД айл КЭЧ ю ЛЕЙ-тэр",
+   "ex_en": "My bad, I gotta run now, I'll catch you later!",
+   "ex_ru": "Мой косяк, мне пора бежать, увидимся позже!",
+   "tip_ru": "My bad — популярный сленг 'моя вина'."
+  },
+  {
+   "id": "m5-peers-09",
+   "month": 5,
+   "track": "peers",
+   "topic_ru": "Вечеринка",
+   "en": "Are you coming to the party tonight?",
+   "ru": "Ты идешь сегодня на тусовку?",
+   "phon": "АР ю КА-минг ту дэ ПАР-ти ту-НАЙТ",
+   "ex_en": "Hey, are you coming to the party tonight after the match?",
+   "ex_ru": "Эй, ты идешь сегодня на вечеринку после матча?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m6-survival-01",
+   "month": 6,
+   "track": "survival",
+   "topic_ru": "Обслуживание",
+   "en": "Excuse me, I received the wrong order at the counter",
+   "ru": "Извините, мне дали не тот заказ на стойке",
+   "phon": "ик-СКЬЮЗ ми ай ри-СИВД дэ РОНГ ОР-дэр эт дэ КАУН-тэр",
+   "ex_en": "Excuse me, I received the wrong order at the counter, I ordered pasta.",
+   "ex_ru": "Извините, мне выдали не тот заказ, я заказывал пасту.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m6-survival-02",
+   "month": 6,
+   "track": "survival",
+   "topic_ru": "Связь/Администрация",
+   "en": "Can you help me set up a local mobile plan?",
+   "ru": "Не могли бы вы помочь мне настроить местный тариф связи?",
+   "phon": "КЭН ю ХЭЛП ми СЕТ ап э ЛОУ-кал МОУ-бил ПЛЭН",
+   "ex_en": "Hello, can you help me set up a local mobile plan for students?",
+   "ex_ru": "Здравствуйте, не могли бы вы помочь мне настроить местный мобильный тариф для студентов?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m6-survival-03",
+   "month": 6,
+   "track": "survival",
+   "topic_ru": "Жилье/Проблема",
+   "en": "What should I do if I lose my room key?",
+   "ru": "Что мне делать, если я потеряю ключ от комнаты?",
+   "phon": "УОТ ШУД ай ДУ иф ай ЛУЗ май РУМ КИ",
+   "ex_en": "What should I do if I lose my room key at night?",
+   "ex_ru": "Что мне делать, если я потеряю ключ от комнаты ночью?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m6-survival-04",
+   "month": 6,
+   "track": "survival",
+   "topic_ru": "Спорт/Врач",
+   "en": "Could you tell me where the athletic trainer's clinic is located?",
+   "ru": "Подскажите, где находится кабинет спортивного врача?",
+   "phon": "КУД ю ТЕЛ ми уэр дэ эс-ЛЕТ-ик ТРЕЙ-нэрз КЛИ-ник из ЛОУ-кей-тид",
+   "ex_en": "Excuse me, could you tell me where the athletic trainer's clinic is located?",
+   "ex_ru": "Извините, не подскажете, где находится кабинет спортивного врача?",
+   "tip_ru": "Athletic trainer — спортивный врач/физиотерапевт в США."
+  },
+  {
+   "id": "m6-survival-05",
+   "month": 6,
+   "track": "survival",
+   "topic_ru": "Оплата",
+   "en": "Is it possible to pay with contactless payment here?",
+   "ru": "Можно ли здесь оплатить бесконтактным способом?",
+   "phon": "из ит ПО-са-бл ту ПЕЙ уиз КОН-тэкт-лис ПЕЙ-мэнт хир",
+   "ex_en": "Is it possible to pay with contactless payment here at the cafe?",
+   "ex_ru": "Можно ли в этом кафе оплатить бесконтактным способом?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m6-survival-06",
+   "month": 6,
+   "track": "survival",
+   "topic_ru": "Транспорт",
+   "en": "How long does it take to get to the airport by train?",
+   "ru": "Сколько времени занимает дорога до аэропорта на поезде?",
+   "phon": "ХАУ ЛОНГ ДАЗ ит ТЕЙК ту ГЕТ ту дэ ЭР-порт бай ТРЕЙН",
+   "ex_en": "How long does it take to get to the airport by train during rush hour?",
+   "ex_ru": "Сколько времени занимает дорога до аэропорта на поезде в час пик?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m6-survival-07",
+   "month": 6,
+   "track": "survival",
+   "topic_ru": "Документы",
+   "en": "I need a receipt for my insurance claim",
+   "ru": "Мне нужен чек для страховой выплаты",
+   "phon": "АЙ нид э ри-СИТ фор май ин-ШУ-рэнс КЛЕЙМ",
+   "ex_en": "I need a detailed receipt for my insurance claim, please.",
+   "ex_ru": "Мне нужен подробный чек для моей страховой компании, пожалуйста.",
+   "tip_ru": "Receipt произносится без звука 'p' (ри-СИТ)."
+  },
+  {
+   "id": "m6-survival-08",
+   "month": 6,
+   "track": "survival",
+   "topic_ru": "Скидки",
+   "en": "Is there a student discount for public transit?",
+   "ru": "Есть ли студенческая скидка на общественный транспорт?",
+   "phon": "из ДЭР э СТЮ-дэнт ДИС-каунт фор ПАБ-лик ТРЭН-зит",
+   "ex_en": "Excuse me, is there a student discount for public transit passes?",
+   "ex_ru": "Извините, есть ли студенческая скидка на проездные билеты?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m6-survival-09",
+   "month": 6,
+   "track": "survival",
+   "topic_ru": "Совет",
+   "en": "Could you recommend a good place to eat near the pool?",
+   "ru": "Можете посоветовать хорошее место, где можно поесть рядом с бассейном?",
+   "phon": "КУД ю ре-ко-МЕНД э ГУД ПЛЕЙС ту ИТ НИР дэ ПУЛ",
+   "ex_en": "Could you recommend a good place to eat near the pool after game?",
+   "ex_ru": "Можете посоветовать хорошее место, где поесть возле бассейна после игры?",
+   "tip_ru": ""
+  },
+  {
+   "id": "m6-waterpolo-01",
+   "month": 6,
+   "track": "waterpolo",
+   "topic_ru": "Интервью/Клуб",
+   "en": "I've been playing goalkeeper for five years in Russia",
+   "ru": "Я играю вратарём уже 5 лет в России",
+   "phon": "АЙВ БИН ПЛЕЙ-инг ГОУЛ-ки-пэр фор ФАЙВ ЙИРЗ ин РА-ша",
+   "ex_en": "Coach, I've been playing goalkeeper for five years in Russia.",
+   "ex_ru": "Тренер, я играю вратарём уже 5 лет в России.",
+   "tip_ru": "Отличная фраза для просмотра/интервью."
+  },
+  {
+   "id": "m6-waterpolo-02",
+   "month": 6,
+   "track": "waterpolo",
+   "topic_ru": "Интервью/Клуб",
+   "en": "My main goal is to adapt quickly to your team's tactical system",
+   "ru": "Моя главная цель — быстро адаптироваться к тактике вашей команды",
+   "phon": "МАЙ МЕЙН ГОУЛ из ту э-ДЭПТ КУИК-ли ту юэр ТИМЗ ТЭК-ти-кал СИС-тэм",
+   "ex_en": "My main goal is to adapt quickly to your team's tactical system and help us win.",
+   "ex_ru": "Моя главная цель — быстро адаптироваться к тактической системе вашей команды и помогать побеждать.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m6-waterpolo-03",
+   "month": 6,
+   "track": "waterpolo",
+   "topic_ru": "Интервью/Клуб",
+   "en": "My strengths are quick legs, reading the shooter, and accurate outlet passes",
+   "ru": "Мои сильные стороны — быстрые ноги, чтение бросающего и точные первые пасы",
+   "phon": "МАЙ СТРЭНГКС ар КУИК ЛЕГЗ, РИ-динг дэ ШУ-тэр, энд А-кью-рэт АУТ-лет ПЭ-сиз",
+   "ex_en": "My strengths are quick legs, reading the shooter, and accurate outlet passes.",
+   "ex_ru": "Мои сильные стороны — быстрые ноги, чтение бросающего и точные первые пасы в контратаку.",
+   "tip_ru": "Strengths — сильные стороны."
+  },
+  {
+   "id": "m6-waterpolo-04",
+   "month": 6,
+   "track": "waterpolo",
+   "topic_ru": "Разбор игры",
+   "en": "We need to communicate more on defense during transitions",
+   "ru": "Нам нужно больше общаться в защите при переходах",
+   "phon": "УИ НИД ту ко-МЮ-ни-кейт МОР он ди-ФЕНС ДЮ-ринг трэн-ЗИ-шэнз",
+   "ex_en": "Guys, we need to communicate more on defense during counterattack transitions.",
+   "ex_ru": "Ребята, нам нужно больше разговаривать в защите при переходах соперника в контратаку.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m6-waterpolo-05",
+   "month": 6,
+   "track": "waterpolo",
+   "topic_ru": "Лидерство",
+   "en": "Coach, I can lead the defense and start the counterattack",
+   "ru": "Тренер, я могу руководить защитой и начинать контратаку",
+   "phon": "КОУЧ ай кэн ЛИД дэ ди-ФЕНС энд СТАРТ дэ КАУН-тэр-э-ТЭК",
+   "ex_en": "Coach, I can lead the defense and start the counterattack with a fast outlet.",
+   "ex_ru": "Тренер, я могу руководить защитой и начинать контратаку быстрым первым пасом.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m6-waterpolo-06",
+   "month": 6,
+   "track": "waterpolo",
+   "topic_ru": "Физика",
+   "en": "My leg drive feels strong during the eggbeater kick",
+   "ru": "Я чувствую мощную работу ног при выталкивании из воды",
+   "phon": "МАЙ ЛЕГ ДРАЙВ ФИЛЗ СТРОНГ ДЮ-ринг дэ ЭГ-би-тэр КИК",
+   "ex_en": "My leg drive feels strong during the eggbeater kick, so I can jump high for lobs.",
+   "ex_ru": "Сегодня я чувствую мощную работу ног на эггбитере, поэтому могу высоко выпрыгивать на навесы.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m6-waterpolo-07",
+   "month": 6,
+   "track": "waterpolo",
+   "topic_ru": "Разбор",
+   "en": "We lost momentum after that turnover in the third quarter",
+   "ru": "Мы потеряли инициативу после той потери в третьем периоде",
+   "phon": "УИ ЛОСТ мо-МЕН-там ЭФ-тэр дэт ТЁРН-оу-вэр ин дэ СЁРД КУО-тэр",
+   "ex_en": "We lost momentum after that turnover in the third quarter, but we recovered.",
+   "ex_ru": "Мы потеряли инициативу после той потери в третьей четверти, но потом восстановились.",
+   "tip_ru": "Turnover — потеря мяча."
+  },
+  {
+   "id": "m6-waterpolo-08",
+   "month": 6,
+   "track": "waterpolo",
+   "topic_ru": "Интервью/Клуб",
+   "en": "I'm confident against both power shots and lob shots",
+   "ru": "Я уверенно играю и против сильных бросков, и против навесов",
+   "phon": "АЙМ КОН-фи-дэнт э-ГЭНСТ БОУС ПАУ-эр ШОТС энд ЛОБ ШОТС",
+   "ex_en": "I'm confident against both power shots and lob shots.",
+   "ex_ru": "Я уверенно играю и против сильных бросков, и против навесов.",
+   "tip_ru": "Power shot — сильный прямой бросок."
+  },
+  {
+   "id": "m6-waterpolo-09",
+   "month": 6,
+   "track": "waterpolo",
+   "topic_ru": "Благодарность",
+   "en": "Thank you for this opportunity to try out for the club",
+   "ru": "Спасибо за эту возможность пройти просмотр в клубе",
+   "phon": "СЭНК ю фор дис о-пор-ТЮ-ни-ти ту ТРАЙ АУТ фор дэ КЛАБ",
+   "ex_en": "Thank you coach for this opportunity to try out for the club!",
+   "ex_ru": "Спасибо, тренер, за эту возможность пройти просмотр в команде!",
+   "tip_ru": "Try out — просмотр / отбор в команду."
+  },
+  {
+   "id": "m6-peers-01",
+   "month": 6,
+   "track": "peers",
+   "topic_ru": "Обсуждение",
+   "en": "Honestly, that was one of the toughest games of the season",
+   "ru": "Честно говоря, это была одна из самых тяжелых игр сезона",
+   "phon": "О-нист-ли дэт уоз УАН ов дэ ТА-фест ГЕЙМЗ ов дэ СИ-зэн",
+   "ex_en": "Honestly, that was one of the toughest games of the season, but we won!",
+   "ex_ru": "Честно говоря, это была одна из самых жестких игр в сезоне, но мы победили!",
+   "tip_ru": ""
+  },
+  {
+   "id": "m6-peers-02",
+   "month": 6,
+   "track": "peers",
+   "topic_ru": "Адаптация",
+   "en": "I'm still getting used to speaking English all day",
+   "ru": "Я все еще привыкаю говорить по-английски целый день",
+   "phon": "АЙМ СТИЛ ГЕ-тинг ЮЗД ту СПИ-кинг ИНГ-лиш ОЛ ДЕЙ",
+   "ex_en": "I'm still getting used to speaking English all day, but it gets easier.",
+   "ex_ru": "Я все еще привыкаю целый день говорить по-английски, но становится проще.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m6-peers-03",
+   "month": 6,
+   "track": "peers",
+   "topic_ru": "Поддержка",
+   "en": "Don't sweat it, we'll get them next time",
+   "ru": "Не парься, мы сделаем их в следующий раз",
+   "phon": "ДОУНТ СУЭТ ит уил ГЕТ дэм НЕКСТ ТАЙМ",
+   "ex_en": "Lost today? Don't sweat it, we'll get them next time!",
+   "ex_ru": "Проиграли сегодня? Не парься, в следующий раз мы их сделаем!",
+   "tip_ru": "Don't sweat it — популярный сленг 'не переживай / не зацикливайся'."
+  },
+  {
+   "id": "m6-peers-04",
+   "month": 6,
+   "track": "peers",
+   "topic_ru": "Дружба",
+   "en": "Hit me up whenever you wanna work out together",
+   "ru": "Пиши/звони мне в любое время, когда захочешь потренить вместе",
+   "phon": "ХИТ ми АП уэн-Э-вэр ю УО-на УЁРК АУТ ту-ГЭ-дэр",
+   "ex_en": "Hey Kirill, hit me up whenever you wanna work out together in the gym.",
+   "ex_ru": "Эй Кирилл, напиши мне в любое время, когда захочешь позаниматься вместе в зале.",
+   "tip_ru": "Hit someone up — связаться / написать кому-то."
+  },
+  {
+   "id": "m6-peers-05",
+   "month": 6,
+   "track": "peers",
+   "topic_ru": "Согласие",
+   "en": "I totally agree with what coach said after the game",
+   "ru": "Я полностью согласен с тем, что сказал тренер после игры",
+   "phon": "АЙ ТОУ-та-ли э-ГРИ уиз уот КОУЧ СЕД ЭФ-тэр дэ ГЕЙМ",
+   "ex_en": "I totally agree with what coach said after the game about defense.",
+   "ex_ru": "Я полностью согласен с тем, что тренер сказал после игры про защиту.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m6-peers-06",
+   "month": 6,
+   "track": "peers",
+   "topic_ru": "Обсуждение",
+   "en": "To be fair, their goalie made some insane saves",
+   "ru": "Честно говоря, их вратарь сделал несколько безумных сейвов",
+   "phon": "ту би ФЕР дэр ГОУ-ли МЕЙД сам ин-СЕЙН СЕЙВЗ",
+   "ex_en": "We missed shots, but to be fair, their goalie made some insane saves.",
+   "ex_ru": "Мы не забили броски, но, надо признать, их вратарь вытащил несколько безумных мячей.",
+   "tip_ru": ""
+  },
+  {
+   "id": "m6-peers-07",
+   "month": 6,
+   "track": "peers",
+   "topic_ru": "Просьба",
+   "en": "Can you break that down for me real quick?",
+   "ru": "Можешь быстро разъяснить мне это?",
+   "phon": "КЭН ю БРЕЙК дэт ДАУН фор ми РИЛ КУИК",
+   "ex_en": "I missed the tactic explanation, can you break that down for me real quick?",
+   "ex_ru": "Я пропустил объяснение тактики, можешь быстро мне разложить что к чему?",
+   "tip_ru": "Break down — разъяснить по полочкам."
+  },
+  {
+   "id": "m6-peers-08",
+   "month": 6,
+   "track": "peers",
+   "topic_ru": "Эмоции",
+   "en": "I'm hyped for tomorrow's tournament",
+   "ru": "Я в полном восторге / заряжен перед завтрашним турниром",
+   "phon": "АЙМ ХАЙПТ фор ту-МО-роуз ТУР-на-мэнт",
+   "ex_en": "Guys, I'm hyped for tomorrow's tournament!",
+   "ex_ru": "Ребята, я так заряжен перед завтрашним турниром!",
+   "tip_ru": "Hyped — очень воодушевлен / предвкушает."
+  },
+  {
+   "id": "m6-peers-09",
+   "month": 6,
+   "track": "peers",
+   "topic_ru": "Прощание",
+   "en": "Catch you at the pool tomorrow morning",
+   "ru": "Увидимся в бассейне завтра утром",
+   "phon": "КЭЧ ю эт дэ ПУЛ ту-МО-роу МОР-нинг",
+   "ex_en": "Have a good night bro, catch you at the pool tomorrow morning!",
+   "ex_ru": "Спокойной ночи, бро, увидимся в бассейне завтра утром!",
+   "tip_ru": ""
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d01",
+   "month": 1,
+   "track": "survival",
+   "title_ru": "Покупка SIM-карты в аэропорту",
+   "situation_ru": "Кирилл прилетел в Европу и пытается купить местную SIM-карту с мобильным интернетом.",
+   "emoji": "📱",
+   "turns": [
+    {
+     "who": "them",
+     "role_ru": "Продавец",
+     "en": "Hello! How can I help you today?",
+     "ru": "Здравствуйте! Чем могу вам помочь?",
+     "phon": "хэлОУ! хАу кэн АЙ хЭлп ю туДЭЙ?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Поздоровайся и скажи, что тебе нужна SIM-карта.",
+     "options": [
+      {
+       "en": "Hello! I need a SIM card, please.",
+       "ru": "Здравствуйте! Мне нужна SIM-карта, пожалуйста.",
+       "phon": "хэлОУ! АЙ нИд э СИМ кард, плИз.",
+       "ok": true
+      },
+      {
+       "en": "Hello! Give me telephone now.",
+       "ru": "Здравствуйте! Дайте мне телефон сейчас.",
+       "ok": false
+      },
+      {
+       "en": "Goodbye! I want play water polo.",
+       "ru": "До свидания! Я хочу играть в водное поло.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "Конструкция 'I need... please' — самый вежливый и простой способ попросить что-то в магазине."
+    },
+    {
+     "who": "them",
+     "role_ru": "Продавец",
+     "en": "Sure. Do you want unlimited data?",
+     "ru": "Конечно. Вы хотите безлимитный интернет?",
+     "phon": "шУр. дУ ю вОнт анлИмитед дЭйта?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Ответь, что да, тебе нужен интернет, и спроси цену.",
+     "options": [
+      {
+       "en": "Yes, I need data. How much is it?",
+       "ru": "Да, мне нужен интернет. Сколько это стоит?",
+       "phon": "йЕс, АЙ нИд дЭйта. хАу мАч из ит?",
+       "ok": true
+      },
+      {
+       "en": "No data, how many cost?",
+       "ru": "Нет интернета, сколько стоит?",
+       "ok": false
+      },
+      {
+       "en": "Yes, I am twenty dollars.",
+       "ru": "Да, я двадцать долларов.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'How much is it?' — стандартный и правильный вопрос о стоимости товара."
+    },
+    {
+     "who": "them",
+     "role_ru": "Продавец",
+     "en": "It is twenty euros per month. May I see your passport?",
+     "ru": "Это стоит 20 евро в месяц. Могу я посмотреть ваш паспорт?",
+     "phon": "ит из твЭнти Юроу пэр мАнс. мЭй АЙ сИ йор пЭспорт?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Передай паспорт и вежливо скажи 'Вот, возьмите'.",
+     "options": [
+      {
+       "en": "Here you go. Here is my passport.",
+       "ru": "Вот, пожалуйста. Вот мой паспорт.",
+       "phon": "хИр ю гОу. хИр из мАй пЭспорт.",
+       "ok": true
+      },
+      {
+       "en": "Take passport fast.",
+       "ru": "Бери паспорт быстро.",
+       "ok": false
+      },
+      {
+       "en": "My passport is green and clean.",
+       "ru": "Мой паспорт зеленый и чистый.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "Выражение 'Here you go' идеальное решение, когда ты что-то передаешь человеку в руки."
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "month": 1,
+   "track": "survival",
+   "title_ru": "На кассе в супермаркете",
+   "situation_ru": "Кирилл покупает воду и батончики в магазине возле общежития.",
+   "emoji": "🛒",
+   "turns": [
+    {
+     "who": "them",
+     "role_ru": "Кассир",
+     "en": "Hi! Did you find everything okay?",
+     "ru": "Привет! Все удалось найти?",
+     "phon": "хАй! дИд ю фАйнд Эврисин Окэй?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Ответь, что да, всё отлично.",
+     "options": [
+      {
+       "en": "Yes, everything is good, thank you!",
+       "ru": "Да, всё хорошо, спасибо!",
+       "phon": "йЕс, Эврисин из гУд, сЭнк ю!",
+       "ok": true
+      },
+      {
+       "en": "No find nothing.",
+       "ru": "Нет найти ничего.",
+       "ok": false
+      },
+      {
+       "en": "I am water pool.",
+       "ru": "Я водный бассейн.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "Фраза 'Everything is good' универсальна и подходит для дружелюбного ответа."
+    },
+    {
+     "who": "them",
+     "role_ru": "Кассир",
+     "en": "Great. Do you need a plastic bag?",
+     "ru": "Отлично. Вам нужен пакет?",
+     "phon": "грЭйт. дУ ю нИд э плЭстик бЭг?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Скажи, что тебе нужен один пакет.",
+     "options": [
+      {
+       "en": "Yes, one bag, please.",
+       "ru": "Да, один пакет, пожалуйста.",
+       "phon": "йЕс, вАн бЭг, плИз.",
+       "ok": true
+      },
+      {
+       "en": "I have packet big.",
+       "ru": "У меня есть пакет большой.",
+       "ok": false
+      },
+      {
+       "en": "No bag, give me pocket.",
+       "ru": "Нет пакета, дай мне карман.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "Простое 'Yes, one bag, please' звучит вежливо и абсолютно понятно."
+    },
+    {
+     "who": "them",
+     "role_ru": "Кассир",
+     "en": "Cash or card?",
+     "ru": "Наличными или картой?",
+     "phon": "кЭш ор кАрд?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Скажи, что будешь платить картой.",
+     "options": [
+      {
+       "en": "Card, please.",
+       "ru": "Картой, пожалуйста.",
+       "phon": "кАрд, плИз.",
+       "ok": true
+      },
+      {
+       "en": "I pay money paper.",
+       "ru": "Я платить деньги бумажные.",
+       "ok": false
+      },
+      {
+       "en": "Card is playing.",
+       "ru": "Карта играет.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "В коротких диалогах на кассе достаточно сказать 'Card, please'."
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "month": 2,
+   "track": "survival",
+   "title_ru": "Заказ еды в кафе",
+   "situation_ru": "Кирилл зашел обедать после тренировки и хочет заказать пасту и воду.",
+   "emoji": "🍝",
+   "turns": [
+    {
+     "who": "them",
+     "role_ru": "Официант",
+     "en": "Are you ready to order?",
+     "ru": "Вы готовы сделать заказ?",
+     "phon": "Ар ю рЭди ту Ордэр?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Скажи, что хочешь пасту с курицей.",
+     "options": [
+      {
+       "en": "Yes, I would like chicken pasta, please.",
+       "ru": "Да, я бы хотел пасту с курицей, пожалуйста.",
+       "phon": "йЕс, АЙ вУд лАйк чИкен пАста, плИз.",
+       "ok": true
+      },
+      {
+       "en": "Give chicken eating.",
+       "ru": "Дай курицу есть.",
+       "ok": false
+      },
+      {
+       "en": "I want kitchen pasta.",
+       "ru": "Я хочу кухонную пасту.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'I would like...' — стандартный способ вежливо заказать блюдо."
+    },
+    {
+     "who": "them",
+     "role_ru": "Официант",
+     "en": "And to drink?",
+     "ru": "А из напитков?",
+     "phon": "энд ту дрИнк?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Попроси воду без газа.",
+     "options": [
+      {
+       "en": "Still water, please.",
+       "ru": "Воду без газа, пожалуйста.",
+       "phon": "стИл вОтэр, плИз.",
+       "ok": true
+      },
+      {
+       "en": "Water without gas bubbles.",
+       "ru": "Вода без пузырьков газа.",
+       "ok": false
+      },
+      {
+       "en": "No water drink.",
+       "ru": "Не воду пить.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "Вода без газа в английском называется 'still water'."
+    },
+    {
+     "who": "them",
+     "role_ru": "Официант",
+     "en": "Anything else for you?",
+     "ru": "Что-нибудь еще?",
+     "phon": "Энисин Элс фор ю?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Скажи, что это всё, спасибо.",
+     "options": [
+      {
+       "en": "That is all, thank you.",
+       "ru": "Это всё, спасибо.",
+       "phon": "зЭт из Ол, сЭнк ю.",
+       "ok": true
+      },
+      {
+       "en": "Finish food, thanks.",
+       "ru": "Закончить еду, спасибо.",
+       "ok": false
+      },
+      {
+       "en": "No more hungry.",
+       "ru": "Больше не голодный.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "Фраза 'That is all' или 'That's all' показывает завершение заказа."
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "month": 2,
+   "track": "survival",
+   "title_ru": "Потерялся в городе",
+   "situation_ru": "Кирилл не может найти дорогу к спортивному комплексу и спрашивает прохожего.",
+   "emoji": "🗺️",
+   "turns": [
+    {
+     "who": "them",
+     "role_ru": "Прохожий",
+     "en": "Excuse me, are you okay?",
+     "ru": "Извините, у вас всё в порядке?",
+     "phon": "иксКьИз мИ, Ар ю окЭй?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Извинись и скажи, что ты заблудился.",
+     "options": [
+      {
+       "en": "Excuse me, I am lost. Can you help me?",
+       "ru": "Извините, я заблудился. Вы можете мне помочь?",
+       "phon": "иксКьИз мИ, АЙ эм лОст. кэн ю хЭлп мИ?",
+       "ok": true
+      },
+      {
+       "en": "Sorry, I am lose playing.",
+       "ru": "Извините, я проигрывать играя.",
+       "ok": false
+      },
+      {
+       "en": "Help! I am trapped.",
+       "ru": "Помогите! Я в ловушке.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'I am lost' — точная фраза для ситуации 'я заблудился'."
+    },
+    {
+     "who": "them",
+     "role_ru": "Прохожий",
+     "en": "Sure! Where are you trying to go?",
+     "ru": "Конечно! Куда вы пытаетесь добраться?",
+     "phon": "шУр! вЭр Ар ю трАйинг ту гОу?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Спроси, где находится бассейн / спортивный центр.",
+     "options": [
+      {
+       "en": "Where is the sports center?",
+       "ru": "Где находится спортивный центр?",
+       "phon": "вЭр из зэ спОртс сЭнтэр?",
+       "ok": true
+      },
+      {
+       "en": "Where go water pool match?",
+       "ru": "Куда идти вода бассейн матч?",
+       "ok": false
+      },
+      {
+       "en": "Show me sport room quick.",
+       "ru": "Покажи мне спорт комнату быстро.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "Конструкция 'Where is...?' идеальна для поиска места."
+    },
+    {
+     "who": "them",
+     "role_ru": "Прохожий",
+     "en": "Go straight and turn left at the traffic light.",
+     "ru": "Идите прямо и поверните налево на светофоре.",
+     "phon": "гОу стрЭйт энд тЭрн лЕфт эт зэ трЭфик лАйт."
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Поблагодари за помощь.",
+     "options": [
+      {
+       "en": "Thank you very much!",
+       "ru": "Большое спасибо!",
+       "phon": "сЭнк ю вЭри мАч!",
+       "ok": true
+      },
+      {
+       "en": "You are nice robot.",
+       "ru": "Ты хороший робот.",
+       "ok": false
+      },
+      {
+       "en": "Good, go home.",
+       "ru": "Хорошо, иди домой.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'Thank you very much' — вежливая благодарность за помощь."
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "month": 3,
+   "track": "survival",
+   "title_ru": "Автобус до бассейна",
+   "situation_ru": "Кирилл уточняет у водителя автобуса, едет ли тот до спортивного комплекса.",
+   "emoji": "🚌",
+   "turns": [
+    {
+     "who": "them",
+     "role_ru": "Водитель",
+     "en": "Watch your step! Where are you going?",
+     "ru": "Осторожно, ступенька! Куда едете?",
+     "phon": "вОтч йор стЕп! вЭр Ар ю гОуинг?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Спроси, идет ли этот автобус до спортивного центра.",
+     "options": [
+      {
+       "en": "Does this bus go to the sports center?",
+       "ru": "Этот автобус идет до спортивного центра?",
+       "phon": "дАз зИс бАс гОу ту зэ спОртс сЭнтэр?",
+       "ok": true
+      },
+      {
+       "en": "Is this bus drive sport pool?",
+       "ru": "Является ли этот автобус водитель спорт бассейн?",
+       "ok": false
+      },
+      {
+       "en": "You go swimming pool bus?",
+       "ru": "Ты идти плавательный бассейн автобус?",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'Does this bus go to...?' — корректная форма спросить о маршруте транспорта."
+    },
+    {
+     "who": "them",
+     "role_ru": "Водитель",
+     "en": "Yes, it stops right in front of it.",
+     "ru": "Да, он останавливается прямо перед ним.",
+     "phon": "йЕс, ит стОпс рАйт ин фрАнт ов ит."
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Спроси, сколько стоит один билет.",
+     "options": [
+      {
+       "en": "How much is one ticket?",
+       "ru": "Сколько стоит один билет?",
+       "phon": "хАу мАч из вАн тИкет?",
+       "ok": true
+      },
+      {
+       "en": "What price single paper?",
+       "ru": "Какая цена одна бумажка?",
+       "ok": false
+      },
+      {
+       "en": "Ticket gives how many money?",
+       "ru": "Билет дает сколько денег?",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'How much is one ticket?' — грамматически верный и простой вопрос."
+    },
+    {
+     "who": "them",
+     "role_ru": "Водитель",
+     "en": "Two dollars and fifty cents.",
+     "ru": "Два доллара пятьдесят центов.",
+     "phon": "тУ дОларз энд фИфти сЭнтс."
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Попроси сказать тебе, когда будет нужная остановка.",
+     "options": [
+      {
+       "en": "Can you tell me when to get off, please?",
+       "ru": "Не могли бы вы сказать мне, когда выходить, пожалуйста?",
+       "phon": "кэн ю тЭл мИ вЭн ту гЕт Оф, плИз?",
+       "ok": true
+      },
+      {
+       "en": "Say stop my body, okay?",
+       "ru": "Скажи стоп моему телу, ладно?",
+       "ok": false
+      },
+      {
+       "en": "Scream when swimming center.",
+       "ru": "Кричи когда плавательный центр.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'Get off' означает 'выходить из транспорта'."
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "month": 3,
+   "track": "peers",
+   "title_ru": "Знакомство в раздевалке",
+   "situation_ru": "Кирилл знакомится с партнером по команде перед первой совместной тренировкой.",
+   "emoji": "🏊‍♂️",
+   "turns": [
+    {
+     "who": "them",
+     "role_ru": "Игрок команды",
+     "en": "Hey man! Are you the new player from Russia?",
+     "ru": "Привет, чувак! Ты новый игрок из России?",
+     "phon": "хЕй мЭн! Ар ю зэ нЬЮ плЭйэр фром рАша?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Подтверди, представься и скажи, что тебя зовут Кирилл.",
+     "options": [
+      {
+       "en": "Hi! Yes, I am. My name is Kirill.",
+       "ru": "Привет! Да. Меня зовут Кирилл.",
+       "phon": "хАй! йЕс, АЙ эм. мАй нЭйм из кирИлл.",
+       "ok": true
+      },
+      {
+       "en": "Hello, I am Kirill Russia player.",
+       "ru": "Привет, я Кирилл Россия игрок.",
+       "ok": false
+      },
+      {
+       "en": "Yes, I call Kirill boy.",
+       "ru": "Да, я называться Кирилл мальчик.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "Простое и вежливое знакомство: 'My name is...'."
+    },
+    {
+     "who": "them",
+     "role_ru": "Игрок команды",
+     "en": "Nice to meet you! What position do you play?",
+     "ru": "Приятно познакомиться! На какой позиции ты играешь?",
+     "phon": "нАйс ту мИт ю! вОт позИшан дУ ю плЭй?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Ответь, что ты играешь вратарём, шапочка номер 1.",
+     "options": [
+      {
+       "en": "Nice to meet you too! I'm the goalkeeper, cap number 1.",
+       "ru": "Мне тоже приятно! Я вратарь, шапочка номер 1.",
+       "phon": "нАйс ту мИт ю тУ! АЙм зэ ГОУЛ-ки-пэр, кЭп НАМ-бэр уАн.",
+       "ok": true
+      },
+      {
+       "en": "I drive car to pool.",
+       "ru": "Я вожу машину в бассейн.",
+       "ok": false
+      },
+      {
+       "en": "My position is ball thrower.",
+       "ru": "Моя позиция кидатель мяча.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "Goalkeeper (коротко goalie) — вратарь. Вратарь играет в красной шапочке с номером 1."
+    },
+    {
+     "who": "them",
+     "role_ru": "Игрок команды",
+     "en": "Awesome! We needed a good goalie. Ready for practice?",
+     "ru": "Круто! Нам нужен был хороший вратарь. Готов к тренировке?",
+     "phon": "Осам! вИ нИдед э гУд ГОу-ли. рЭди фор прЭктис?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Ответь, что да, готов, и поинтересуйся, тяжелые ли здесь тренировки.",
+     "options": [
+      {
+       "en": "Yes, I am ready! Is the practice hard today?",
+       "ru": "Да, я готов! Сегодня тяжелая тренировка?",
+       "phon": "йЕс, АЙ эм рЭди! из зэ прЭктис хАрд тудЭй?",
+       "ok": true
+      },
+      {
+       "en": "Ready yes! Is coach angry heavy?",
+       "ru": "Готов да! Тренер злой тяжелый?",
+       "ok": false
+      },
+      {
+       "en": "I go swim fast now bye.",
+       "ru": "Я идти плавать быстро сейчас пока.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'Practice' — стандартное слово для спортивной тренировки в США."
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "month": 4,
+   "track": "waterpolo",
+   "title_ru": "Разбор вратарского упражнения с тренером",
+   "situation_ru": "Тренер объясняет вратарю Кириллу, как действовать при бросках и начинать контратаку.",
+   "emoji": "📋",
+   "turns": [
+    {
+     "who": "them",
+     "role_ru": "Тренер",
+     "en": "Kirill, when the shooter is on the left side, cover the near post and stay big.",
+     "ru": "Кирилл, когда бросающий слева, закрывай ближнюю штангу и держись «большим».",
+     "phon": "кирИлл, уЭн зэ ШУ-тэр из он зэ лЭфт сАйд, КА-вэр зэ нИр пОуст энд стЭй бИг."
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Переспроси, выходить ли тебе вперёд на бросающего или оставаться в воротах.",
+     "options": [
+      {
+       "en": "Should I push out or stay in the goal?",
+       "ru": "Мне выходить вперёд или оставаться в воротах?",
+       "phon": "шУд АЙ пУш Аут ор стЭй ин зэ гОул?",
+       "ok": true
+      },
+      {
+       "en": "I throw ball hard or give guy?",
+       "ru": "Я кидаю мяч сильно или даю парню?",
+       "ok": false
+      },
+      {
+       "en": "Do I kick water fast now?",
+       "ru": "Я пинаю воду быстро сейчас?",
+       "ok": false
+      }
+     ],
+     "explain_ru": "Push out — выйти из ворот навстречу бросающему; stay in the goal — остаться на линии ворот."
+    },
+    {
+     "who": "them",
+     "role_ru": "Тренер",
+     "en": "Stay in the goal and read the shooter. If you catch the ball, make a quick outlet pass.",
+     "ru": "Оставайся в воротах и читай бросающего. Если поймал мяч — делай быстрый первый пас.",
+     "phon": "стЭй ин зэ гОул энд рИд зэ ШУ-тэр. иф ю кЭч зэ бОл, мЭйк э куИк АУт-лет пЭс."
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Кивни и скажи, что понял: после сейва — быстрый первый пас.",
+     "options": [
+      {
+       "en": "Got it, coach! After the save, a quick outlet pass.",
+       "ru": "Понял, тренер! После сейва — быстрый первый пас.",
+       "phon": "гОт ит, кОуч! Эф-тэр зэ сЭйв, э куИк АУт-лет пЭс.",
+       "ok": true
+      },
+      {
+       "en": "I understand coach, I am big shooter.",
+       "ru": "Я понимать тренер, я большой стрелок.",
+       "ok": false
+      },
+      {
+       "en": "Yes sir, I swimming back home.",
+       "ru": "Да сэр, я плыть обратно домой.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "Save — сейв (отбитый или пойманный бросок), outlet pass — первый пас в контратаку."
+    },
+    {
+     "who": "them",
+     "role_ru": "Тренер",
+     "en": "Great focus! Let's do this five times, watch the lob too.",
+     "ru": "Отличный настрой! Давай сделаем это пять раз, следи и за навесом.",
+     "phon": "грЭйт фОкас! лЕтс дУ зИс фАйв тАймз, уОтч зэ лОб тУ."
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Скажи, что ты готов начинать.",
+     "options": [
+      {
+       "en": "Ready when you are!",
+       "ru": "Готов, как только дадите команду!",
+       "phon": "рЭди вЭн ю Ар!",
+       "ok": true
+      },
+      {
+       "en": "We start clock tick tack.",
+       "ru": "Мы начинать часы тик так.",
+       "ok": false
+      },
+      {
+       "en": "Let's go swim fast goodbye.",
+       "ru": "Пошли плыть быстро пока.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "Ready when you are — отличная фраза готовности начать упражнение."
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "month": 4,
+   "track": "peers",
+   "title_ru": "Переписка в мессенджере после игры",
+   "situation_ru": "Партнер по команде пишет Кириллу в чате после выигранного матча.",
+   "emoji": "💬",
+   "turns": [
+    {
+     "who": "them",
+     "role_ru": "Партнер по команде",
+     "en": "Great game today Kirill! You scored three awesome goals!",
+     "ru": "Отличная игра сегодня, Кирилл! Ты забил три крутых гола!",
+     "phon": "грЭйт гЭйм тудЭй кирИлл! ю скОрд срИ Осам гОулз!"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Поблагодари и скажи, что вся команда сыграла отлично.",
+     "options": [
+      {
+       "en": "Thanks bro! The whole team played really well today.",
+       "ru": "Спасибо, бро! Вся команда сегодня сыграла очень хорошо.",
+       "phon": "сЭнкс брО! зэ хОул тИм плЭйд рИали вЭл тудЭй.",
+       "ok": true
+      },
+      {
+       "en": "Thank you, I am best player in world.",
+       "ru": "Спасибо, я лучший игрок в мире.",
+       "ok": false
+      },
+      {
+       "en": "Yes I shoot goals, you watch only.",
+       "ru": "Да я забивать голы, ты смотреть только.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'The whole team played well' показывает командный дух и вежливость."
+    },
+    {
+     "who": "them",
+     "role_ru": "Партнер по команде",
+     "en": "Are you coming to grab some pizza with us now?",
+     "ru": "Пойдешь с нами перекусить пиццу сейчас?",
+     "phon": "Ар ю кАминг ту грЭб сАм пИтса виз Ас нАу?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Ответь, что с удовольствием присоединишься.",
+     "options": [
+      {
+       "en": "Sounds great! Where are you guys going?",
+       "ru": "Звучит отлично! Куда вы идете?",
+       "phon": "сАундз грЭйт! вЭр Ар ю гАйз гОуинг?",
+       "ok": true
+      },
+      {
+       "en": "I like pizza eating with hands.",
+       "ru": "Я любить пицца кушать руками.",
+       "ok": false
+      },
+      {
+       "en": "Pizza is food, I am player.",
+       "ru": "Пицца это еда, я игрок.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'Sounds great!' — очень распространенная фраза для согласия на предложение."
+    },
+    {
+     "who": "them",
+     "role_ru": "Партнер по команде",
+     "en": "At the place near the pool. See you there in ten minutes!",
+     "ru": "В местечке возле бассейна. Увидимся там через 10 минут!",
+     "phon": "эт зэ плЭйс нИр зэ пУл. сИ ю зЭр ин тЭн мИнитс!"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Напиши 'Скоро буду!'.",
+     "options": [
+      {
+       "en": "See you soon! I'll be there in 5 minutes.",
+       "ru": "До скорого! Буду там через 5 минут.",
+       "phon": "сИ ю сУн! АЙл бИ зЭр ин фАйв мИнитс.",
+       "ok": true
+      },
+      {
+       "en": "I coming running fast legs.",
+       "ru": "Я приходить бежать быстрые ноги.",
+       "ok": false
+      },
+      {
+       "en": "Wait my body near pizza.",
+       "ru": "Жди мое тело возле пиццы.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'See you soon' и 'I'll be there' — разговорный стандарт."
+    }
+   ]
+  },
+  {
+   "id": "d09",
+   "month": 5,
+   "track": "waterpolo",
+   "title_ru": "Визит к физиотерапевту",
+   "situation_ru": "Кирилл на приеме у спортивного врача из-за боли в плече.",
+   "emoji": "🩺",
+   "turns": [
+    {
+     "who": "them",
+     "role_ru": "Физиотерапевт",
+     "en": "Hi Kirill. What seems to be the problem today?",
+     "ru": "Привет, Кирилл. На что жалуешься сегодня?",
+     "phon": "хАй кирИлл. вОт сИмз ту бИ зэ прОблэм тудЭй?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Объясни, что у тебя болит правое плечо, когда ты бросаешь мяч.",
+     "options": [
+      {
+       "en": "My right shoulder hurts when I throw the ball.",
+       "ru": "Мое правое плечо болит, когда я бросаю мяч.",
+       "phon": "мАй рАйт шОулдэр хЭртс вЭн АЙ срОу зэ бОл.",
+       "ok": true
+      },
+      {
+       "en": "Right arm broken by ball throwing.",
+       "ru": "Правая рука сломана бросанием мяча.",
+       "ok": false
+      },
+      {
+       "en": "I have sickness in hand.",
+       "ru": "У меня болезнь в руке.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'My shoulder hurts' — точная и естественная формулировка боли в плече."
+    },
+    {
+     "who": "them",
+     "role_ru": "Физиотерапевт",
+     "en": "How long have you felt this pain?",
+     "ru": "Как долго ты чувствуешь эту боль?",
+     "phon": "хАу лОнг хэв ю фЭлт зИс пЭйн?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Скажи, что боль появилась 3 дня назад после тяжелой тренировки.",
+     "options": [
+      {
+       "en": "It started three days ago after a hard practice.",
+       "ru": "Это началось три дня назад после тяжелой тренировки.",
+       "phon": "ит стАртид срИ дЭйз эгОу Эфтэр э хАрд прЭктис.",
+       "ok": true
+      },
+      {
+       "en": "Three days before I cry from swim.",
+       "ru": "Три дня до я плакать от плавания.",
+       "ok": false
+      },
+      {
+       "en": "Pain living here long time 3 days.",
+       "ru": "Боль живет здесь долгое время 3 дня.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'It started ... ago' — так правильно говорить о времени начала симптомов."
+    },
+    {
+     "who": "them",
+     "role_ru": "Физиотерапевт",
+     "en": "Okay, take two days of rest and ice your shoulder twice a day.",
+     "ru": "Хорошо, отдохни два дня и прикладывай лед к плечу дважды в день.",
+     "phon": "окЭй, тЭйк тУ дЭйз ов рЭст энд АЙс йор шОулдэр твАйс э дЭй."
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Спроси, сможешь ли ты играть в субботу.",
+     "options": [
+      {
+       "en": "Will I be able to play in the game on Saturday?",
+       "ru": "Смогу ли я сыграть в матче в субботу?",
+       "phon": "вИл АЙ бИ Эйбл ту плЭй ин зэ гЭйм он сЭтэрдэй?",
+       "ok": true
+      },
+      {
+       "en": "I play Saturday match yes or no?",
+       "ru": "Я играть суббота матч да или нет?",
+       "ok": false
+      },
+      {
+       "en": "Saturday water polo can my shoulder?",
+       "ru": "Суббота водное поло может мое плечо?",
+       "ok": false
+      }
+     ],
+     "explain_ru": "Конструкция 'Will I be able to...?' используется для вопросов о будущих возможностях."
+    }
+   ]
+  },
+  {
+   "id": "d10",
+   "month": 5,
+   "track": "survival",
+   "title_ru": "Разговор с комендантом общежития",
+   "situation_ru": "Кирилл обсуждает ключи и интернет с администратором кампуса.",
+   "emoji": "🏢",
+   "turns": [
+    {
+     "who": "them",
+     "role_ru": "Комендант",
+     "en": "Hello! Are you the new athlete checking into room 204?",
+     "ru": "Здравствуйте! Вы новый спортсмен, заселяющийся в комнату 204?",
+     "phon": "хэлОУ! Ар ю зэ нЬЮ Эслит чЭкинг Ин ту рУм тУ О фОр?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Подтверди и спроси пароль от Wi-Fi.",
+     "options": [
+      {
+       "en": "Yes, that's me! Could you tell me the Wi-Fi password?",
+       "ru": "Да, это я! Не могли бы вы подсказать пароль от Wi-Fi?",
+       "phon": "йЕс, зЭтс мИ! кУд ю тЭл мИ зэ вАй-фАй пЭсворд?",
+       "ok": true
+      },
+      {
+       "en": "Yes I room 204. Give internet code.",
+       "ru": "Да я комната 204. Дай интернет код.",
+       "ok": false
+      },
+      {
+       "en": "I athlete boy. Where is computer network?",
+       "ru": "Я спортсмен мальчик. Где компьютерная сеть?",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'Could you tell me...?' — предельно вежливая форма просьбы."
+    },
+    {
+     "who": "them",
+     "role_ru": "Комендант",
+     "en": "Here is the Wi-Fi info and your key card. Laundry is on the first floor.",
+     "ru": "Вот информация про Wi-Fi и ваш ключ-карта. Прачечная на первом этаже.",
+     "phon": "хИр из зэ вАй-фАй Инфо энд йор кИ кАрд. лОндри из он зэ фЭрст флОр."
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Уточни, со скольки и до скольки открыта прачечная.",
+     "options": [
+      {
+       "en": "What hours is the laundry room open?",
+       "ru": "В какие часы открыта прачечная?",
+       "phon": "вОт Ауэрз из зэ лОндри рУм Оупэн?",
+       "ok": true
+      },
+      {
+       "en": "When I wash clothes machine time?",
+       "ru": "Когда я стирать одежда машина время?",
+       "ok": false
+      },
+      {
+       "en": "Laundry room work fast or slow?",
+       "ru": "Прачечная комната работать быстро или медленно?",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'What hours is ... open?' — грамотный способ узнать время работы."
+    },
+    {
+     "who": "them",
+     "role_ru": "Комендант",
+     "en": "It is open 24/7. Let me know if you need anything else.",
+     "ru": "Она открыта 24/7. Дайте знать, если вам понадобится что-то еще.",
+     "phon": "ит из Оупэн твЭнти фОр сЭвэн. лЕт мИ нОу иф ю нИд Энисин Элс."
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Поблагодари и попрощайся.",
+     "options": [
+      {
+       "en": "Thank you for your help! Have a nice day.",
+       "ru": "Спасибо за помощь! Хорошего дня.",
+       "phon": "сЭнк ю фор йор хЭлп! хЭв э нАйс дЭй.",
+       "ok": true
+      },
+      {
+       "en": "Thanks man, bye bye room.",
+       "ru": "Спасибо чувак, пока пока комната.",
+       "ok": false
+      },
+      {
+       "en": "I go sleep now goodbye.",
+       "ru": "Я идти спать сейчас до свидания.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "Пожелание 'Have a nice day' всегда звучит вежливо и неуместно ошибиться."
+    }
+   ]
+  },
+  {
+   "id": "d11",
+   "month": 6,
+   "track": "waterpolo",
+   "title_ru": "Разговор с тренером об усталости",
+   "situation_ru": "После серии тяжелых игр Кирилл обсуждает со главным тренером свое физическое состояние.",
+   "emoji": "🏊",
+   "turns": [
+    {
+     "who": "them",
+     "role_ru": "Главный тренер",
+     "en": "Kirill, I noticed your swim times were a bit slower today. Everything okay?",
+     "ru": "Кирилл, я заметил, что твое время в плавании сегодня чуть хуже. Всё в порядке?",
+     "phon": "кирИлл, АЙ нОутист йор свИм тАймз вЭр эбИт слОуэр тудЭй. Эврисин окЭй?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Признайся, что чувствуешь сильную усталость после трех игр за неделю.",
+     "options": [
+      {
+       "en": "To be honest, I feel really tired after playing three games this week.",
+       "ru": "Честно говоря, я чувствую сильную усталость после трех игр на этой неделе.",
+       "phon": "ту бИ Онист, АЙ фИл рИали тАйэрд Эфтэр плЭйинг срИ гЭймз зИс вИк.",
+       "ok": true
+      },
+      {
+       "en": "I am full dead body from games.",
+       "ru": "Я полностью мертвое тело от игр.",
+       "ok": false
+      },
+      {
+       "en": "Swimming is no good for my muscles.",
+       "ru": "Плавание не хорошо для моих мышц.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'To be honest...' помогает открыто и вежливо объяснить ситуацию тренеру."
+    },
+    {
+     "who": "them",
+     "role_ru": "Главный тренер",
+     "en": "I understand. Would you like to skip tomorrow morning's gym session?",
+     "ru": "Я понимаю. Хочешь пропустить завтрашнюю утреннюю тренажерку?",
+     "phon": "АЙ андэрстЭнд. вУд ю лАйк ту скИп тумОроу мОрнингз джИм сЭшан?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Скажи, что тебе лучше сделать легкую растяжку и поплавать вместо зала.",
+     "options": [
+      {
+       "en": "Yes, please. I think light stretching and easy swimming would be better.",
+       "ru": "Да, пожалуйста. Думаю, легкая растяжка и легкое плавание будут лучше.",
+       "phon": "йЕс, плИз. АЙ сИнк лАйт стрЭтчинг энд Изи свИминг вУд бИ бЭтэр.",
+       "ok": true
+      },
+      {
+       "en": "Gym no, I sleep in bed all day.",
+       "ru": "Зал нет, я спать в кровати весь день.",
+       "ok": false
+      },
+      {
+       "en": "I don't like heavy iron tomorrow.",
+       "ru": "Я не любить тяжелое железо завтра.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "Конструкция 'I think ... would be better' показывает профессиональный подход спортсмена."
+    },
+    {
+     "who": "them",
+     "role_ru": "Главный тренер",
+     "en": "Sounds like a solid plan. Recover well, we need you ready for Saturday.",
+     "ru": "Звучит как отличный план. Восстанавливайся, ты нужен нам готовым к субботе.",
+     "phon": "сАундз лАйк э сОлид плЭн. рикАвэр вЭл, вИ нИд ю рЭди фор сЭтэрдэй."
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Пообещай восстановиться и быть готовым к матчу.",
+     "options": [
+      {
+       "en": "Thank you, coach! I will be 100% ready for the match.",
+       "ru": "Спасибо, тренер! Я буду готов к матчу на все 100%.",
+       "phon": "сЭнк ю, кОуч! АЙ вИл бИ вАн хАндред персЭнт рЭди фор зэ мЭч.",
+       "ok": true
+      },
+      {
+       "en": "Okay coach, I try not to die.",
+       "ru": "Окей тренер, я стараться не умереть.",
+       "ok": false
+      },
+      {
+       "en": "See you when game starts.",
+       "ru": "Увидимся когда игра начнет.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'I will be 100% ready' — сильная фраза для демонстрации уверенности."
+    }
+   ]
+  },
+  {
+   "id": "d12",
+   "month": 6,
+   "track": "waterpolo",
+   "title_ru": "Интервью с рекрутером клуба",
+   "situation_ru": "Спортивный менеджер европейского клуба проводит собеседование с Кириллом.",
+   "emoji": "💼",
+   "turns": [
+    {
+     "who": "them",
+     "role_ru": "Рекрутер",
+     "en": "Hello Kirill! Thank you for meeting with us. Why do you want to join our team?",
+     "ru": "Привет, Кирилл! Спасибо, что встретился с нами. Почему ты хочешь прийти в нашу команду?",
+     "phon": "хэлОУ кирИлл! сЭнк ю фор мИтинг виз Ас. вАй дУ ю вОнт ту джОин Ауэр тИм?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Скажи, что у клуба отличные традиции и ты хочешь развиваться как игрок.",
+     "options": [
+      {
+       "en": "Your club has a great tradition, and I want to improve my skills here.",
+       "ru": "У вашего клуба великие традиции, и я хочу развивать свои навыки здесь.",
+       "phon": "йор клАб хЭз э грЭйт трэдИшан, энд АЙ вОнт ту импрУв мАй скИлз хИр.",
+       "ok": true
+      },
+      {
+       "en": "I want join because money is good.",
+       "ru": "Я хочу вступить потому что деньги хорошие.",
+       "ok": false
+      },
+      {
+       "en": "You have big pool and nice city.",
+       "ru": "У вас большой бассейн и красивый город.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'Improve my skills' (улучшать свои навыки) — отличный ответ для интервью."
+    },
+    {
+     "who": "them",
+     "role_ru": "Рекрутер",
+     "en": "That's great to hear. Are you ready to adapt to living in a new country?",
+     "ru": "Приятно слышать. Ты готов адаптироваться к жизни в новой стране?",
+     "phon": "зЭтс грЭйт ту хИр. Ар ю рЭди ту эдЭпт ту лИвинг ин э нЬЮ кАнтри?"
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Ответь, что активно учишь английский и готов к новым вызовам.",
+     "options": [
+      {
+       "en": "Yes, I am learning English every day and I am ready for new challenges.",
+       "ru": "Да, я каждый день учу английский и готов к новым вызовам.",
+       "phon": "йЕс, АЙ эм лЭрнинг Инглиш Эври дЭй энд АЙ эм рЭди фор нЬЮ чЭлэнджиз.",
+       "ok": true
+      },
+      {
+       "en": "I speak English bad but swim fast.",
+       "ru": "Я говорить по-английски плохо но плыть быстро.",
+       "ok": false
+      },
+      {
+       "en": "Living new country is easy no problem.",
+       "ru": "Жить новая страна легко нет проблем.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'Ready for new challenges' (готов к новым вызовам) показывает зрелость и мотивацию."
+    },
+    {
+     "who": "them",
+     "role_ru": "Рекрутер",
+     "en": "Excellent. We will send the draft contract to your agent by Friday.",
+     "ru": "Отлично. Мы отправим проект контракта твоему агенту к пятнице.",
+     "phon": "Эксэлент. вИ вИл сЭнд зэ дрЭфт кОнтракт ту йор Эйджент бАй фрАйдэй."
+    },
+    {
+     "who": "me",
+     "role_ru": "Ты",
+     "prompt_ru": "Поблагодари за доверие и вырази надежду на успешное сотрудничество.",
+     "options": [
+      {
+       "en": "Thank you for this opportunity! I look forward to working together.",
+       "ru": "Спасибо за эту возможность! С нетерпением жду нашего сотрудничества.",
+       "phon": "сЭнк ю фор зИс опортьУнити! АЙ лУк фОрвард ту вЭркинг тугЭзэр.",
+       "ok": true
+      },
+      {
+       "en": "Good contract send quickly please.",
+       "ru": "Хороший контракт отправлять быстро пожалуйста.",
+       "ok": false
+      },
+      {
+       "en": "Bye, I wait money in Friday.",
+       "ru": "Пока, я ждать деньги в пятницу.",
+       "ok": false
+      }
+     ],
+     "explain_ru": "'I look forward to...' — профессиональное выражение ожидания будущего сотрудничества."
+    }
+   ]
+  }
+ ],
+ "sos": [
+  {
+   "cat": "Не понял",
+   "en": "Say that slower, please.",
+   "ru": "Скажите это медленнее, пожалуйста.",
+   "phon": "сЭй зЭт слОуэр, плИз."
+  },
+  {
+   "cat": "Не понял",
+   "en": "Could you repeat that?",
+   "ru": "Не могли бы вы повторить?",
+   "phon": "кУд ю рипИт зЭт?"
+  },
+  {
+   "cat": "Не понял",
+   "en": "I don't understand.",
+   "ru": "Я не понимаю.",
+   "phon": "АЙ дОунт андэрстЭнд."
+  },
+  {
+   "cat": "Не понял",
+   "en": "What does this word mean?",
+   "ru": "Что означает это слово?",
+   "phon": "вОт дАз зИс вЭрд мИн?"
+  },
+  {
+   "cat": "Не понял",
+   "en": "Please write it down.",
+   "ru": "Пожалуйста, напишите это.",
+   "phon": "плИз рАйт ит дАун."
+  },
+  {
+   "cat": "Помощь",
+   "en": "Can you help me?",
+   "ru": "Вы можете мне помочь?",
+   "phon": "кэн ю хЭлп мИ?"
+  },
+  {
+   "cat": "Помощь",
+   "en": "I am lost.",
+   "ru": "Я заблудился.",
+   "phon": "АЙ эм лОст."
+  },
+  {
+   "cat": "Помощь",
+   "en": "Where is the nearest police station?",
+   "ru": "Где ближайший полицейский участок?",
+   "phon": "вЭр из зэ нИрест полИс стЭйшан?"
+  },
+  {
+   "cat": "Помощь",
+   "en": "I lost my phone.",
+   "ru": "Я потерял свой телефон.",
+   "phon": "АЙ лОст мАй фОун."
+  },
+  {
+   "cat": "Помощь",
+   "en": "Emergency, please call an ambulance!",
+   "ru": "Срочно, вызовите скорую!",
+   "phon": "имЭрдженси, плИз кОл эн Эмбьюланс!"
+  },
+  {
+   "cat": "Еда",
+   "en": "I'm allergic to nuts.",
+   "ru": "У меня аллергия на орехи.",
+   "phon": "АЙм элЭрджик ту нАтс."
+  },
+  {
+   "cat": "Еда",
+   "en": "Can I have the menu, please?",
+   "ru": "Можно мне меню, пожалуйста?",
+   "phon": "кэн АЙ хЭв зэ мЭнью, плИз?"
+  },
+  {
+   "cat": "Еда",
+   "en": "Still water, please.",
+   "ru": "Воду без газа, пожалуйста.",
+   "phon": "стИл вОтэр, плИз."
+  },
+  {
+   "cat": "Еда",
+   "en": "The check, please.",
+   "ru": "Счет, пожалуйста.",
+   "phon": "зэ чЭк, плИз."
+  },
+  {
+   "cat": "Еда",
+   "en": "Is this food spicy?",
+   "ru": "Эта еда острая?",
+   "phon": "из зИс фУд спАйси?"
+  },
+  {
+   "cat": "Магазин",
+   "en": "How much is it?",
+   "ru": "Сколько это стоит?",
+   "phon": "хАу мАч из ит?"
+  },
+  {
+   "cat": "Магазин",
+   "en": "Do you accept credit cards?",
+   "ru": "Вы принимаете кредитные карты?",
+   "phon": "дУ ю эксЭпт крЭдит кАрдз?"
+  },
+  {
+   "cat": "Магазин",
+   "en": "I need a plastic bag.",
+   "ru": "Мне нужен пакет.",
+   "phon": "АЙ нИд э плЭстик бЭг."
+  },
+  {
+   "cat": "Магазин",
+   "en": "Where can I find water?",
+   "ru": "Где я могу найти воду?",
+   "phon": "вЭр кэн АЙ фАйнд вОтэр?"
+  },
+  {
+   "cat": "Магазин",
+   "en": "Where is the fitting room?",
+   "ru": "Где примерочная?",
+   "phon": "вЭр из зэ фИтинг рУм?"
+  },
+  {
+   "cat": "Транспорт",
+   "en": "Where is the bus to the sports center?",
+   "ru": "Где автобус до спортивного центра?",
+   "phon": "вЭр из зэ бАс ту зэ спОртс сЭнтэр?"
+  },
+  {
+   "cat": "Транспорт",
+   "en": "Which platform for the train to central station?",
+   "ru": "Какая платформа для поезда до центрального вокзала?",
+   "phon": "вИч плЭтформ фор зэ трЭйн ту сЭнтрал стЭйшан?"
+  },
+  {
+   "cat": "Транспорт",
+   "en": "One ticket to downtown, please.",
+   "ru": "Один билет до центра города, пожалуйста.",
+   "phon": "вАн тИкет ту дАунтаун, плИз."
+  },
+  {
+   "cat": "Транспорт",
+   "en": "Does this bus go to the airport?",
+   "ru": "Этот автобус идет в аэропорт?",
+   "phon": "дАз зИс бАс гОу ту зэ Ээрпорт?"
+  },
+  {
+   "cat": "Транспорт",
+   "en": "Stop here, please.",
+   "ru": "Остановитесь здесь, пожалуйста.",
+   "phon": "стОп хИр, плИз."
+  },
+  {
+   "cat": "Жильё",
+   "en": "What is the Wi-Fi password?",
+   "ru": "Какой пароль от Wi-Fi?",
+   "phon": "вОт из зэ вАй-фАй пЭсворд?"
+  },
+  {
+   "cat": "Жильё",
+   "en": "My key card is not working.",
+   "ru": "Мой ключ-карта не работает.",
+   "phon": "мАй кИ кАрд из нОт вЭркинг."
+  },
+  {
+   "cat": "Жильё",
+   "en": "Where is the laundry room?",
+   "ru": "Где находится прачечная?",
+   "phon": "вЭр из зэ лОндри рУм?"
+  },
+  {
+   "cat": "Жильё",
+   "en": "There is no hot water in my room.",
+   "ru": "В моей комнате нет горячей воды.",
+   "phon": "зЭр из нОу хОт вОтэр ин мАй рУм."
+  },
+  {
+   "cat": "Жильё",
+   "en": "What time is checkout?",
+   "ru": "Во сколько выезд из номера?",
+   "phon": "вОт тАйм из чЭкАут?"
+  },
+  {
+   "cat": "Здоровье",
+   "en": "My shoulder hurts.",
+   "ru": "У меня болит плечо.",
+   "phon": "мАй шОулдэр хЭртс."
+  },
+  {
+   "cat": "Здоровье",
+   "en": "I need a doctor.",
+   "ru": "Мне нужен врач.",
+   "phon": "АЙ нИд э дОктэр."
+  },
+  {
+   "cat": "Здоровье",
+   "en": "Where is the nearest pharmacy?",
+   "ru": "Где ближайшая аптека?",
+   "phon": "вЭр из зэ нИрест фАрмаси?"
+  },
+  {
+   "cat": "Здоровье",
+   "en": "I feel dizzy and tired.",
+   "ru": "У меня кружится голова и я устал.",
+   "phon": "АЙ фИл дИзи энд тАйэрд."
+  },
+  {
+   "cat": "Здоровье",
+   "en": "Do you have painkillers?",
+   "ru": "У вас есть обезболивающее?",
+   "phon": "дУ ю хЭв пЭйнкилерз?"
+  },
+  {
+   "cat": "Деньги и связь",
+   "en": "Where is the nearest ATM?",
+   "ru": "Где ближайший банкомат?",
+   "phon": "вЭр из зэ нИрест эй-ти-Эм?"
+  },
+  {
+   "cat": "Деньги и связь",
+   "en": "I need a local SIM card.",
+   "ru": "Мне нужна местная SIM-карта.",
+   "phon": "АЙ нИд э лОкал СИМ кАрд."
+  },
+  {
+   "cat": "Деньги и связь",
+   "en": "My card was declined.",
+   "ru": "Моя карта была отклонена.",
+   "phon": "мАй кАрд ваз диклАйнд."
+  },
+  {
+   "cat": "Деньги и связь",
+   "en": "Can I exchange currency here?",
+   "ru": "Могу я обменять валюту здесь?",
+   "phon": "кэн АЙ иксчЭйндж кАренси хИр?"
+  },
+  {
+   "cat": "Деньги и связь",
+   "en": "I need to charge my phone.",
+   "ru": "Мне нужно зарядить телефон.",
+   "phon": "АЙ нИд ту чАрдж мАй фОун."
+  },
+  {
+   "cat": "Водное поло",
+   "en": "Which cap do I wear today?",
+   "ru": "Какую шапочку мне сегодня надеть?",
+   "phon": "уИч кЭп дУ АЙ уЭр тудЭй?"
+  },
+  {
+   "cat": "Водное поло",
+   "en": "Outlet pass to the wing!",
+   "ru": "Первый пас на край!",
+   "phon": "АУт-лет пЭс ту зэ уИн!"
+  },
+  {
+   "cat": "Водное поло",
+   "en": "We are on extra man offense.",
+   "ru": "Мы разыгрываем лишнего (атака в большинстве).",
+   "phon": "вИ Ар он Экстра мЭн офЕнс."
+  },
+  {
+   "cat": "Водное поло",
+   "en": "Press the attacker closely!",
+   "ru": "Прессуй нападающего плотно!",
+   "phon": "прЭс зэ этЭкэр клОусли!"
+  },
+  {
+   "cat": "Общение",
+   "en": "Nice to meet you!",
+   "ru": "Приятно познакомиться!",
+   "phon": "нАйс ту мИт ю!"
+  },
+  {
+   "cat": "Общение",
+   "en": "What's your phone number?",
+   "ru": "Какой у тебя номер телефона?",
+   "phon": "вОтс йор фОун нАмбэр?"
+  },
+  {
+   "cat": "Общение",
+   "en": "See you tomorrow at practice!",
+   "ru": "Увидимся завтра на тренировке!",
+   "phon": "сИ ю тумОроу эт прЭктис!"
+  },
+  {
+   "cat": "Общение",
+   "en": "Have a great weekend!",
+   "ru": "Отличных выходных!",
+   "phon": "хЭв э грЭйт вИкэнд!"
+  },
+  {
+   "cat": "Водное поло",
+   "en": "I'm the goalkeeper, cap number 1.",
+   "ru": "Я вратарь, шапочка номер 1.",
+   "phon": "АЙм зэ ГОУЛ-ки-пэр, кЭп НАМ-бэр уАн."
+  },
+  {
+   "cat": "Водное поло",
+   "en": "Watch the lob!",
+   "ru": "Смотри навес!",
+   "phon": "уОтч зэ лОб!"
+  },
+  {
+   "cat": "Водное поло",
+   "en": "Shot clock!",
+   "ru": "Время владения!",
+   "phon": "шОт клОк!"
+  },
+  {
+   "cat": "Водное поло",
+   "en": "Clear the lane!",
+   "ru": "Открой обзор!",
+   "phon": "клИр зэ лЭйн!"
+  },
+  {
+   "cat": "Водное поло",
+   "en": "Break! Counter!",
+   "ru": "Убегаем в контратаку!",
+   "phon": "брЭйк! кАун-тэр!"
+  }
+ ]
+}

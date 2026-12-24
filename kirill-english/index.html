@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061a2b">
+<meta name="description" content="Английский для Кирилла: 6 месяцев от нуля до разговорного уровня для водного поло и жизни в Европе или США.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="English Polo">
+<title>English Polo — английский для Кирилла</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">🤽</span><div><b>English Polo</b><small id="topSub">Английский для Кирилла</small></div></div>
+  <div class="stats">
+    <span class="pill" id="pillStreak" title="Серия дней">🔥 0</span>
+    <span class="pill" id="pillXp" title="Очки опыта">⭐ 0</span>
+  </div>
+</header>
+
+<main id="view" class="view" aria-live="polite"></main>
+
+<nav class="tabbar" id="tabbar">
+  <button data-tab="today" class="tab active"><span>🎯</span>Сегодня</button>
+  <button data-tab="cards" class="tab"><span>🃏</span>Карточки</button>
+  <button data-tab="dialogues" class="tab"><span>💬</span>Диалоги</button>
+  <button data-tab="sos" class="tab"><span>🆘</span>SOS</button>
+  <button data-tab="progress" class="tab"><span>📈</span>Прогресс</button>
+</nav>
+
+<div id="toast" class="toast" role="status"></div>
+<script src="./app.js"></script>
+</body>
+</html>
