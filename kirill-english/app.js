@@ -85,7 +85,45 @@
     clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.classList.remove('show'); }, 1800);
   }
 
-  // ---------- speech ----------
+  // ---------- speech: MP3 first, speechSynthesis fallback ----------
+  var AUDIO_MAP = {};
+  var audioEl = null;
+  var audioUnlocked = false;
+  var speakingBtn = null;
+  var SILENT_WAV = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQEAAACBhY0A';
+
+  function getAudioEl() {
+    if (audioEl) return audioEl;
+    audioEl = new Audio();
+    audioEl.setAttribute('playsinline', 'true');
+    audioEl.setAttribute('webkit-playsinline', 'true');
+    audioEl.preload = 'auto';
+    return audioEl;
+  }
+  function unlockAudio() {
+    if (audioUnlocked) return;
+    var a = getAudioEl();
+    try {
+      a.src = SILENT_WAV;
+      var p = a.play();
+      audioUnlocked = true;
+      if (p && p.then) {
+        p.then(function () {
+          if (String(a.src).indexOf('data:audio/wav') === 0) a.pause();
+        }).catch(function () {});
+      } else if (String(a.src).indexOf('data:audio/wav') === 0) {
+        a.pause();
+      }
+    } catch (e) { audioUnlocked = false; }
+  }
+  function clearSpeakOutline() {
+    if (speakingBtn) { speakingBtn.style.outline = ''; speakingBtn = null; }
+  }
+  function markSpeakBtn(btn) {
+    clearSpeakOutline();
+    if (btn) { speakingBtn = btn; btn.style.outline = '2px solid #4cc3ff'; }
+  }
+
   var voices = [];
   function loadVoices() { try { voices = window.speechSynthesis.getVoices() || []; } catch (e) { voices = []; } }
   if ('speechSynthesis' in window) {
@@ -99,19 +137,48 @@
     var pref = pool.filter(function (v) { return /samantha|google us|google uk|daniel|karen|aaron|ava|allison|serena|nicky|natural/i.test(v.name); });
     return pref[0] || pool[0] || null;
   }
-  var speakingBtn = null;
-  function speak(text, slow, btn) {
+  function speakFallback(text, slow, btn) {
     if (!('speechSynthesis' in window) || !text) { toast('Озвучка недоступна в этом браузере'); return; }
     try {
-      window.speechSynthesis.cancel();
-      if (speakingBtn) speakingBtn.style.outline = '';
-      var u = new SpeechSynthesisUtterance(String(text).replace(/\.\.\.|…/g, ''));
+      if (window.speechSynthesis.speaking || window.speechSynthesis.pending) window.speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(String(text).replace(/\.\.\.|…/g, ' '));
       u.lang = S.settings.accent;
       var v = pickVoice(S.settings.accent); if (v) u.voice = v;
       u.rate = slow ? 0.7 : 0.95;
-      if (btn) { speakingBtn = btn; btn.style.outline = '2px solid #4cc3ff'; u.onend = u.onerror = function () { btn.style.outline = ''; }; }
+      markSpeakBtn(btn);
+      u.onend = u.onerror = function () { clearSpeakOutline(); };
       window.speechSynthesis.speak(u);
     } catch (e) { toast('Не удалось озвучить'); }
+  }
+  function speak(text, slow, btn) {
+    if (!text) return;
+    try { if ('speechSynthesis' in window && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) window.speechSynthesis.cancel(); } catch (e) {}
+    var file = AUDIO_MAP[text];
+    if (!file) { speakFallback(text, slow, btn); return; }
+    try {
+      var a = getAudioEl();
+      var token = (speak.token = (speak.token || 0) + 1);
+      a.pause();
+      a.onended = a.onerror = null;
+      a.src = './audio/' + file;
+      a.playbackRate = slow ? 0.7 : 1;
+      markSpeakBtn(btn);
+      function failPlay() {
+        if (speak.token !== token) return;
+        clearSpeakOutline();
+        speakFallback(text, slow, btn);
+      }
+      a.onended = function () { if (speak.token === token) clearSpeakOutline(); };
+      a.onerror = failPlay;
+      var p = a.play();
+      try { a.playbackRate = slow ? 0.7 : 1; } catch (e2) {}
+      if (p && p.then) p.then(function () { audioUnlocked = true; }).catch(function (err) {
+        if (err && err.name === 'AbortError') return;
+        failPlay();
+      });
+    } catch (e) {
+      speakFallback(text, slow, btn);
+    }
   }
   // speak buttons: data-say + optional data-slow
   function sayBtns(text) {
@@ -124,11 +191,47 @@
     return '<button class="speak" data-say="' + a + '" aria-label="Слушать">🔊</button><button class="speak slow" data-say="' + a + '" data-slow="1" aria-label="Медленно">🐢</button>';
   }
 
-  // ---------- microphone pronunciation check (Web Speech API) ----------
+  // ---------- microphone pronunciation check (MediaRecorder + Worker, Web Speech fallback) ----------
   var SR = null;
   try { SR = window.SpeechRecognition || window.webkitSpeechRecognition || null; } catch (e) { SR = null; }
-  var mic = { status: 'idle', key: '', target: '', heard: '', result: null, msg: '', rec: null, timer: null };
+  var MIC_CHECK_URL = 'https://kirill-english-speech.d-stefinov.workers.dev/check-pronunciation';
+  var MIC_MAX_BYTES = 2 * 1024 * 1024;
+  var MIC_MAX_MS = 5000;
+  var mic = { status: 'idle', key: '', target: '', heard: '', result: null, msg: '', rec: null, timer: null, stream: null, chunks: [], mime: '', mode: '' };
   var MIC_HINT = 'Микрофон работает в Safari на iPhone или Chrome на Android после открытия по HTTPS. Проверь, что доступ к микрофону разрешён.';
+  function canRecord() {
+    return !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+  }
+  function pickRecordMime() {
+    var types = ['audio/mp4', 'audio/aac', 'audio/webm;codecs=opus', 'audio/webm', 'audio/ogg;codecs=opus', 'audio/ogg'];
+    if (!window.MediaRecorder) return '';
+    for (var i = 0; i < types.length; i++) {
+      try {
+        if (!MediaRecorder.isTypeSupported || MediaRecorder.isTypeSupported(types[i])) return types[i];
+      } catch (e) {}
+    }
+    return '';
+  }
+  function baseMime(m) {
+    m = String(m || 'audio/mp4').split(';')[0].trim().toLowerCase();
+    if (m === 'audio/m4a' || m === 'audio/x-m4a' || m === 'audio/mp4a-latm') return 'audio/mp4';
+    if (m === 'audio/x-aac') return 'audio/aac';
+    return m || 'audio/mp4';
+  }
+  function stopMicStream() {
+    if (mic.stream) {
+      try { mic.stream.getTracks().forEach(function (t) { t.stop(); }); } catch (e) {}
+      mic.stream = null;
+    }
+  }
+  function blobToDataUrl(blob) {
+    return new Promise(function (resolve, reject) {
+      var r = new FileReader();
+      r.onload = function () { resolve(String(r.result || '')); };
+      r.onerror = function () { reject(r.error || new Error('read')); };
+      r.readAsDataURL(blob);
+    });
+  }
 
   var CONTRACTIONS = {
     "i'm": 'i am', "you're": 'you are', "we're": 'we are', "they're": 'they are', "he's": 'he is', "she's": 'she is', "it's": 'it is',
@@ -213,20 +316,166 @@
   function micStop(silent) {
     if (mic.timer) { clearTimeout(mic.timer); mic.timer = null; }
     var r = mic.rec; mic.rec = null;
-    if (r) { try { r.onresult = r.onerror = r.onend = null; r.stop(); } catch (e) {} }
+    if (r) {
+      try {
+        if (mic.mode === 'record') {
+          r.ondataavailable = r.onerror = r.onstop = null;
+          if (r.state === 'recording') r.stop();
+        } else {
+          r.onresult = r.onerror = r.onend = null;
+          r.stop();
+        }
+      } catch (e) {}
+    }
+    stopMicStream();
     if (mic.status === 'listening') mic.status = 'idle';
     if (!silent) render();
   }
-  function micReset() { micStop(true); mic.key = ''; mic.target = ''; mic.heard = ''; mic.result = null; mic.msg = ''; mic.status = 'idle'; }
-
-  function micStart(key, target) {
-    if (mic.status === 'listening' && mic.key === key) { micStop(false); return; }
+  function micReset() {
     micStop(true);
-    mic.key = key; mic.target = target; mic.heard = ''; mic.result = null; mic.msg = '';
+    mic.key = ''; mic.target = ''; mic.heard = ''; mic.result = null; mic.msg = '';
+    mic.status = 'idle'; mic.chunks = []; mic.mime = ''; mic.mode = '';
+  }
+
+  function applyMicScore(target, heard, score, passed, feedback) {
+    var cmp = compareSpeech(target, heard || '');
+    if (typeof score === 'number' && !isNaN(score)) cmp.score = Math.max(0, Math.min(100, Math.round(score)));
+    mic.heard = heard || '';
+    mic.result = cmp;
+    mic.result.passed = typeof passed === 'boolean' ? passed : cmp.score >= 70;
+    mic.result.feedback = feedback || '';
+    mic.status = 'done';
+    if (mic.result.passed || cmp.score >= 85) addXp(2);
+    save();
+    render();
+  }
+
+  function sendPronunciation(blob, mime, target) {
+    mic.status = 'checking';
+    mic.msg = '';
+    render();
+    if (blob.size > MIC_MAX_BYTES) {
+      mic.status = 'error';
+      mic.msg = 'Запись слишком длинная. Скажи фразу короче и попробуй ещё раз.';
+      render();
+      return;
+    }
+    blobToDataUrl(blob).then(function (dataUrl) {
+      var payload = {
+        audioBase64: dataUrl,
+        mimeType: baseMime(mime),
+        expectedText: target,
+        expected: target
+      };
+      return fetch(MIC_CHECK_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      }).then(function (res) {
+        return res.json().catch(function () { return {}; }).then(function (data) {
+          return { res: res, data: data || {} };
+        });
+      });
+    }).then(function (out) {
+      var data = out.data, res = out.res;
+      if (!res.ok || data.ok === false) {
+        mic.status = 'error';
+        if (data.error === 'too_large') mic.msg = 'Запись слишком большая. Скажи фразу короче.';
+        else if (res.status === 429) mic.msg = 'Слишком много попыток. Подожди немного и попробуй ещё раз.';
+        else mic.msg = 'Не удалось проверить произношение. Послушай 🐢 и повтори вслух.';
+        render();
+        return;
+      }
+      applyMicScore(target, data.transcript || '', Number(data.score), data.passed, data.feedback || '');
+    }).catch(function () {
+      mic.status = 'error';
+      mic.msg = navigator.onLine === false
+        ? 'Нет интернета: проверка произношения требует сети. Послушай 🐢 и повтори вслух.'
+        : 'Не удалось связаться с сервером проверки. Послушай 🐢 и повтори вслух.';
+      render();
+    });
+  }
+
+  function finishRecording(target) {
+    var rec = mic.rec;
+    mic.rec = null;
+    if (mic.timer) { clearTimeout(mic.timer); mic.timer = null; }
+    var chunks = mic.chunks.slice();
+    var mime = (rec && rec.mimeType) || mic.mime || 'audio/mp4';
+    stopMicStream();
+    var blob = new Blob(chunks, { type: mime });
+    if (!blob.size) {
+      mic.status = 'error';
+      mic.msg = 'Не расслышал. Нажми 🎤 и скажи фразу чуть громче.';
+      render();
+      return;
+    }
+    sendPronunciation(blob, mime, target);
+  }
+
+  function micStartRecord(key, target) {
+    mic.mode = 'record';
+    mic.status = 'listening';
+    mic.chunks = [];
+    mic.mime = pickRecordMime();
+    render();
+    navigator.mediaDevices.getUserMedia({ audio: true, video: false }).then(function (stream) {
+      if (mic.key !== key || mic.status !== 'listening') {
+        try { stream.getTracks().forEach(function (t) { t.stop(); }); } catch (e) {}
+        return;
+      }
+      mic.stream = stream;
+      var rec;
+      try {
+        rec = mic.mime ? new MediaRecorder(stream, { mimeType: mic.mime }) : new MediaRecorder(stream);
+      } catch (e) {
+        try { rec = new MediaRecorder(stream); } catch (e2) {
+          stopMicStream();
+          mic.status = 'error';
+          mic.msg = 'Не удалось включить запись. ' + MIC_HINT;
+          render();
+          return;
+        }
+      }
+      mic.rec = rec;
+      mic.mime = rec.mimeType || mic.mime || 'audio/mp4';
+      rec.ondataavailable = function (ev) { if (ev.data && ev.data.size) mic.chunks.push(ev.data); };
+      rec.onerror = function () {
+        mic.rec = null;
+        stopMicStream();
+        mic.status = 'error';
+        mic.msg = 'Запись прервалась. Нажми 🎤 и попробуй ещё раз.';
+        render();
+      };
+      rec.onstop = function () { finishRecording(target); };
+      try {
+        rec.start();
+        mic.timer = setTimeout(function () {
+          if (mic.rec === rec && rec.state === 'recording') {
+            try { rec.stop(); } catch (e) {}
+          }
+        }, MIC_MAX_MS);
+      } catch (e) {
+        mic.rec = null;
+        stopMicStream();
+        mic.status = 'error';
+        mic.msg = 'Не удалось включить микрофон. ' + MIC_HINT;
+        render();
+      }
+    }).catch(function (err) {
+      stopMicStream();
+      mic.status = 'error';
+      var name = (err && err.name) || '';
+      if (name === 'NotAllowedError' || name === 'PermissionDeniedError') mic.msg = 'Доступ к микрофону запрещён. Разреши микрофон для этого сайта в настройках браузера.';
+      else if (name === 'NotFoundError' || name === 'DevicesNotFoundError') mic.msg = 'Микрофон не найден или занят другим приложением.';
+      else mic.msg = 'Не удалось включить микрофон. ' + MIC_HINT;
+      render();
+    });
+  }
+
+  function micStartSpeech(key, target) {
+    mic.mode = 'speech';
     if (!SR) { mic.status = 'error'; mic.msg = 'Этот браузер не умеет распознавать речь. ' + MIC_HINT; render(); return; }
-    if (window.isSecureContext === false) { mic.status = 'error'; mic.msg = 'Микрофон доступен только по защищённому адресу (HTTPS). ' + MIC_HINT; render(); return; }
-    if (navigator.onLine === false) { mic.status = 'error'; mic.msg = 'Нет интернета: распознавание речи на телефоне обычно требует сети. Послушай 🐢 и повтори вслух.'; render(); return; }
-    try { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); } catch (e) {}
     var rec;
     try { rec = new SR(); } catch (e) { mic.status = 'error'; mic.msg = 'Не удалось включить микрофон. ' + MIC_HINT; render(); return; }
     mic.rec = rec;
@@ -249,10 +498,7 @@
           gotResult = true;
           var best = null;
           finals.forEach(function (t) { var c = compareSpeech(target, t); if (!best || c.score > best.score) best = c; });
-          mic.heard = best.heard; mic.result = best; mic.status = 'done';
-          if (best.score >= 85) addXp(2);
-          save();
-          render();
+          applyMicScore(target, best.heard, best.score, best.score >= 70, '');
         } else if (interim) {
           mic.heard = interim; updateMicLive();
         }
@@ -277,11 +523,31 @@
     try {
       rec.start();
       mic.status = 'listening';
-      mic.timer = setTimeout(function () { try { rec.stop(); } catch (e) {} }, 12000);
+      mic.timer = setTimeout(function () { try { rec.stop(); } catch (e) {} }, MIC_MAX_MS);
     } catch (e) {
       mic.rec = null; mic.status = 'error'; mic.msg = 'Не удалось включить микрофон. ' + MIC_HINT;
     }
     render();
+  }
+
+  function micStart(key, target) {
+    if (mic.status === 'listening' && mic.key === key) {
+      if (mic.mode === 'record' && mic.rec && mic.rec.state === 'recording') {
+        try { mic.rec.stop(); } catch (e) { micStop(false); }
+        return;
+      }
+      micStop(false);
+      return;
+    }
+    if (mic.status === 'checking') return;
+    micStop(true);
+    mic.key = key; mic.target = target; mic.heard = ''; mic.result = null; mic.msg = '';
+    try { if (audioEl) audioEl.pause(); } catch (e) {}
+    try { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); } catch (e) {}
+    if (window.isSecureContext === false) { mic.status = 'error'; mic.msg = 'Микрофон доступен только по защищённому адресу (HTTPS). ' + MIC_HINT; render(); return; }
+    if (navigator.onLine === false) { mic.status = 'error'; mic.msg = 'Нет интернета: проверка произношения требует сети. Послушай 🐢 и повтори вслух.'; render(); return; }
+    if (canRecord()) { micStartRecord(key, target); return; }
+    micStartSpeech(key, target);
   }
   function updateMicLive() {
     var el = document.querySelector('.mic-live');
@@ -292,13 +558,17 @@
   function micBlock(key, target) {
     var active = mic.key === key;
     var listening = active && mic.status === 'listening';
-    var html = '<div class="mic-wrap"><button class="btn mic-btn' + (listening ? ' listening' : '') + '" data-mic="' + esc(key) + '" data-target="' + esc(target) + '">' +
-      (listening ? '<span class="pulse">🎤</span> Слушаю… (нажми, чтобы остановить)' : '🎤 Произнести') + '</button>';
-    if (active && listening) html += '<div class="mic-live small muted">' + (mic.heard ? 'Слышу: "' + esc(mic.heard) + '"' : 'Говори по-английски…') + '</div>';
+    var checking = active && mic.status === 'checking';
+    var html = '<div class="mic-wrap"><button class="btn mic-btn' + (listening ? ' listening' : '') + '" data-mic="' + esc(key) + '" data-target="' + esc(target) + '"' + (checking ? ' disabled' : '') + '>' +
+      (listening ? '<span class="pulse">🎤</span> Говори… (нажми, чтобы остановить)' : (checking ? 'Проверяю…' : '🎤 Произнести')) + '</button>';
+    if (active && listening) html += '<div class="mic-live small muted">' + (mic.heard ? 'Слышу: "' + esc(mic.heard) + '"' : 'Говори…') + '</div>';
+    if (active && checking) html += '<div class="mic-live small muted">Проверяю произношение…</div>';
     if (active && mic.status === 'error') html += '<div class="mic-result mid"><div>' + esc(mic.msg) + '</div></div>';
     if (active && mic.status === 'done' && mic.result) {
       var f = feedbackFor(mic.result.score);
-      html += '<div class="mic-result ' + f.cls + '"><div class="mic-score"><b>' + esc(f.text) + '</b><span>' + mic.result.score + '%</span></div>' +
+      if (mic.result.passed) f = { cls: 'good', text: 'Отлично! 👍' };
+      else if (mic.result.score >= 60) f = { cls: 'mid', text: 'Почти! Попробуй ещё раз' };
+      html += '<div class="mic-result ' + f.cls + '"><div class="mic-score"><b>' + esc(mic.result.feedback || f.text) + '</b><span>' + mic.result.score + '%</span></div>' +
         '<div class="small">Ты сказал: "' + esc(mic.heard) + '"</div>' +
         '<div class="mic-words">' + mic.result.words.map(function (w) { return '<span class="' + (w.ok ? 'ok' : 'miss') + '">' + esc(w.w) + '</span>'; }).join(' ') + '</div>' +
         '<div class="audio-row"><button class="speak" data-say="' + esc(target) + '" aria-label="Слушать">🔊</button><button class="speak slow" data-say="' + esc(target) + '" data-slow="1">🐢 0.7x</button></div></div>';
@@ -414,16 +684,20 @@
 
   function flashcardHtml(c, flipped, actions) {
     var tr = trackById(c.track);
-    return '<div class="flip' + (flipped ? ' flipped' : '') + '" data-act="flip"><div class="flip-inner">' +
-      '<div class="face front"><div class="top"><span class="tag">' + tr.emoji + ' ' + esc(tr.title) + '</span><span class="tag y">Месяц ' + c.month + '</span></div>' +
-      '<div class="mid"><div class="en">' + esc(c.en) + '</div>' + (S.settings.showPhon ? '<div class="phon">[' + esc(c.phon) + ']</div>' : '') +
-      sayBtns(c.en) + '</div><div class="hint">Нажми на карточку, чтобы увидеть перевод</div></div>' +
-      '<div class="face back"><div class="top"><span class="tag">' + esc(c.topic_ru || '') + '</span><span class="tag y">Месяц ' + c.month + '</span></div><div class="mid">' +
-      '<div class="ru" style="font-size:22px;font-weight:700">' + esc(c.ru) + '</div>' +
-      '<div class="en" style="font-size:20px">' + esc(c.en) + '</div>' +
-      (c.ex_en ? '<div style="margin-top:6px"><div>' + esc(c.ex_en) + '</div><div class="small muted">' + esc(c.ex_ru) + '</div></div>' : '') +
-      (c.tip_ru ? '<div class="small" style="color:var(--yellow)">💡 ' + esc(c.tip_ru) + '</div>' : '') +
-      sayBtns(c.ex_en || c.en) + '</div><div class="hint">Нажми, чтобы перевернуть</div></div></div></div>' + micBlock('card:' + c.id, c.en) + actions;
+    var face;
+    if (!flipped) {
+      face = '<div class="face front"><div class="top"><span class="tag">' + tr.emoji + ' ' + esc(tr.title) + '</span><span class="tag y">Месяц ' + c.month + '</span></div>' +
+        '<div class="mid"><div class="en">' + esc(c.en) + '</div>' + (S.settings.showPhon ? '<div class="phon">[' + esc(c.phon) + ']</div>' : '') +
+        sayBtns(c.en) + '</div><div class="hint">Нажми на карточку, чтобы увидеть перевод</div></div>';
+    } else {
+      face = '<div class="face back"><div class="top"><span class="tag">' + esc(c.topic_ru || '') + '</span><span class="tag y">Месяц ' + c.month + '</span></div><div class="mid">' +
+        '<div class="ru" style="font-size:22px;font-weight:700">' + esc(c.ru) + '</div>' +
+        '<div class="en" style="font-size:20px">' + esc(c.en) + '</div>' +
+        (c.ex_en ? '<div style="margin-top:6px"><div>' + esc(c.ex_en) + '</div><div class="small muted">' + esc(c.ex_ru) + '</div></div>' : '') +
+        (c.tip_ru ? '<div class="small" style="color:var(--yellow)">💡 ' + esc(c.tip_ru) + '</div>' : '') +
+        sayBtns(c.ex_en || c.en) + '</div><div class="hint">Нажми, чтобы скрыть перевод</div></div>';
+    }
+    return '<div class="flashcard' + (flipped ? ' revealed' : '') + '" data-act="flip">' + face + '</div>' + micBlock('card:' + c.id, c.en) + actions;
   }
 
   function renderSession() {
@@ -464,7 +738,8 @@
     var html = '';
     st.dLog.forEach(function (l) {
       html += '<div class="bubble ' + l.who + '"><div class="who">' + esc(l.role) + '</div><div class="en">' + esc(l.en) + '</div>' +
-        (S.settings.showPhon && l.phon ? '<div class="phon">[' + esc(l.phon) + ']</div>' : '') + '<div class="ru">' + esc(l.ru) + '</div></div>';
+        (S.settings.showPhon && l.phon ? '<div class="phon">[' + esc(l.phon) + ']</div>' : '') + '<div class="ru">' + esc(l.ru) + '</div>' +
+        '<div class="audio-row" style="justify-content:flex-start;margin-top:8px">' + sayMini(l.en) + '</div></div>';
     });
     if (st.dTurn >= dlg.turns.length) {
       var meTurns = dlg.turns.filter(function (t) { return t.who === 'me'; }).length;
@@ -477,7 +752,7 @@
     if (t.who === 'them') {
       st.dLog.push({ who: 'them', role: t.role_ru, en: t.en, ru: t.ru, phon: t.phon });
       st.dTurn++;
-      setTimeout(function () { speak(t.en, S.settings.slow); }, 250);
+      speak(t.en, S.settings.slow);
       return dialogueBody(dlg, st, inSession);
     }
     html += '<div class="card"><div class="small muted">Твоя реплика</div><div style="font-size:18px;font-weight:700">🗣 ' + esc(t.prompt_ru) + '</div></div>';
@@ -773,7 +1048,9 @@
   }
 
   // ---------- events ----------
+  document.addEventListener('pointerdown', function () { unlockAudio(); }, true);
   document.addEventListener('click', function (e) {
+    unlockAudio();
     var mb = e.target.closest('[data-mic]');
     if (mb) { e.stopPropagation(); micStart(mb.dataset.mic, mb.dataset.target); return; }
     var say = e.target.closest('[data-say]');
@@ -815,8 +1092,13 @@
 
   // ---------- boot ----------
   S = load();
-  fetch('./curriculum.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
-    D = d; render();
+  Promise.all([
+    fetch('./curriculum.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
+    fetch('./audio/manifest.json').then(function (r) { return r.ok ? r.json() : { files: {} }; }).catch(function () { return { files: {} }; })
+  ]).then(function (pair) {
+    D = pair[0];
+    AUDIO_MAP = (pair[1] && pair[1].files) || {};
+    render();
   }).catch(function () {
     view.innerHTML = '<div class="card">Не удалось загрузить учебные данные. Открой приложение через http(s)-адрес, а не как файл.</div>';
   });

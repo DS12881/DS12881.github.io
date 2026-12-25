@@ -52,16 +52,15 @@ p{margin:6px 0}
 .tag{display:inline-block;font-size:12px;padding:3px 8px;border-radius:999px;background:rgba(24,160,251,.18);color:var(--accent2);font-weight:700}
 .tag.y{background:rgba(247,195,49,.16);color:var(--yellow)}
 .tag.g{background:rgba(46,204,113,.16);color:var(--green)}
-/* flashcard */
-.flip{perspective:1000px;margin:10px 0}
-.flip-inner{position:relative;display:grid;min-height:300px;transition:transform .45s;transform-style:preserve-3d;cursor:pointer}
-.flip.flipped .flip-inner{transform:rotateY(180deg)}
-.face{grid-area:1/1;position:relative;min-height:340px;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:14px 16px;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;text-align:center;border:1px solid var(--line);gap:8px}
+/* flashcard: 2D reveal, no 3D flip */
+.flashcard{margin:10px 0;cursor:pointer}
+.face{position:relative;min-height:340px;border-radius:22px;padding:14px 16px;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;text-align:center;border:1px solid var(--line);gap:8px;animation:cardfade .18s ease}
 .front{background:linear-gradient(160deg,#114a7d,#0b2c4a)}
-.back{background:linear-gradient(160deg,#17406a,#0d2f4d);transform:rotateY(180deg)}
+.back{background:linear-gradient(160deg,#17406a,#0d2f4d)}
 .face .hint{font-size:12px;color:var(--muted)}
 .face .top{width:100%;display:flex;justify-content:space-between;gap:6px}
 .face .mid{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;width:100%}
+@keyframes cardfade{from{opacity:.35}to{opacity:1}}
 .progress{height:10px;background:#0a2238;border-radius:999px;overflow:hidden;border:1px solid var(--line)}
 .progress>i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:999px;transition:width .3s}
 .progress.y>i{background:linear-gradient(90deg,#d9a520,var(--yellow))}
@@ -107,6 +106,7 @@ select,input[type=file]{background:var(--card2);color:var(--text);border:1px sol
 .mic-wrap{margin:10px 0}
 .mic-btn{background:var(--card2);border:1px solid var(--accent);color:var(--text)}
 .mic-btn.listening{background:#5a1d2a;border-color:var(--red)}
+.mic-btn:disabled{opacity:.7}
 .mic-btn .pulse{display:inline-block;animation:micpulse 1s infinite}
 @keyframes micpulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.3);opacity:.6}}
 .mic-live{text-align:center;margin-top:6px;min-height:18px}
