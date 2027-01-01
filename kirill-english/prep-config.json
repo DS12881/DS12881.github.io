@@ -1,0 +1,31 @@
+{
+  "SYNC_URL": "",
+  "practice": {
+    "english": [
+      {
+        "id": "det-practice",
+        "label": "Duolingo English Test — бесплатная практика",
+        "url": "https://englishtest.duolingo.com/practice"
+      }
+    ],
+    "sat": [
+      {
+        "id": "khan-sat",
+        "label": "Khan Academy — Official Digital SAT Prep",
+        "url": "https://www.khanacademy.org/digital-sat"
+      },
+      {
+        "id": "bluebook",
+        "label": "College Board Bluebook — полные пробные тесты",
+        "url": "https://bluebook.collegeboard.org/students/download-bluebook"
+      }
+    ],
+    "toefl": [
+      {
+        "id": "ets-toefl",
+        "label": "ETS — бесплатная практика TOEFL",
+        "url": "https://www.ets.org/toefl/test-takers/ibt/prepare.html"
+      }
+    ]
+  }
+}

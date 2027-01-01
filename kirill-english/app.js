@@ -595,6 +595,7 @@
     if (tab === 'cards') return renderCards();
     if (tab === 'dialogues') return dlgState ? renderDialogue() : renderDialogueList();
     if (tab === 'sos') return renderSos();
+    if (tab === 'prep') return window.PoloPrep ? PoloPrep.render(view) : (view.innerHTML = '<div class="card">Не удалось открыть подготовку.</div>');
     if (tab === 'progress') return renderProgress();
   }
 
@@ -1057,6 +1058,11 @@
     if (say) { e.stopPropagation(); speak(say.dataset.say, !!say.dataset.slow || S.settings.slow, say); return; }
     var tb = e.target.closest('.tab');
     if (tb) { setTab(tb.dataset.tab); return; }
+    var prepEl = e.target.closest('[data-prep]');
+    if (prepEl && window.PoloPrep && prepEl.dataset.prep !== 'day' && prepEl.dataset.prep !== 'goal') {
+      if (PoloPrep.handleClick(prepEl)) { render(); }
+      return;
+    }
     var el = e.target.closest('[data-act]');
     if (!el) return;
     var a = el.dataset.act;
@@ -1086,7 +1092,16 @@
       case 'exportJson': exportJson(); break;
       case 'copyJson': copyJson(); break;
       case 'resetStart': S.startDate = today(); S.monthOverride = 0; save(); toast('Старт — сегодня'); render(); break;
-      case 'resetAll': if (confirm('Удалить весь прогресс? Это нельзя отменить.')) { S = defaults(); save(); toast('Прогресс сброшен'); render(); } break;
+      case 'resetAll': if (confirm('Удалить весь прогресс? Это нельзя отменить.')) { S = defaults(); save(); if (window.PoloPrep) PoloPrep.reset(); toast('Прогресс сброшен'); render(); } break;
+    }
+  });
+
+  document.addEventListener('change', function (e) {
+    var el = e.target;
+    if (!el || !el.dataset || !window.PoloPrep) return;
+    if (el.dataset.prep === 'day' || el.dataset.prep === 'goal') {
+      PoloPrep.handleChange(el);
+      if (tab === 'prep') render();
     }
   });
 
@@ -1094,16 +1109,35 @@
   S = load();
   Promise.all([
     fetch('./curriculum.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
-    fetch('./audio/manifest.json').then(function (r) { return r.ok ? r.json() : { files: {} }; }).catch(function () { return { files: {} }; })
+    fetch('./audio/manifest.json').then(function (r) { return r.ok ? r.json() : { files: {} }; }).catch(function () { return { files: {} }; }),
+    fetch('./prep-config.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
+    fetch('./prep-plan.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
   ]).then(function (pair) {
     D = pair[0];
     AUDIO_MAP = (pair[1] && pair[1].files) || {};
+    if (window.PoloPrep) PoloPrep.init(pair[2], pair[3]);
     render();
   }).catch(function () {
     view.innerHTML = '<div class="card">Не удалось загрузить учебные данные. Открой приложение через http(s)-адрес, а не как файл.</div>';
   });
 
   if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
-    window.addEventListener('load', function () { navigator.serviceWorker.register('./sw.js').catch(function () {}); });
+    var hadController = !!navigator.serviceWorker.controller;
+    var refreshing = false;
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (!hadController || refreshing) return;
+      refreshing = true;
+      window.location.reload();
+    });
+    navigator.serviceWorker.addEventListener('message', function (ev) {
+      if (!ev.data || ev.data.type !== 'ep-updated' || !hadController || refreshing) return;
+      refreshing = true;
+      window.location.reload();
+    });
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('./sw.js').then(function (reg) {
+        if (reg && reg.update) reg.update();
+      }).catch(function () {});
+    });
   }
 })();
